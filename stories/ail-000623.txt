@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1x296ob/comment/pf0z0mm
+@fadingsignal
+I have a little mini keyboard 6 button + knob input device for macros/games or whatever and the software it came with is so bad it doesn't fully work.
+
+I plugged it in, asked Codex to find it in the USB stack and make me a custom new app to assign keys, and it did so in roughly 2 minutes, with extra features I asked for and a key test mode to ensure the assigned input was actually firing what it's supposed to.
+
+We're in some pretty wild times...
+#date
+2026-10
+#tags
+daily-life, technology, Codex

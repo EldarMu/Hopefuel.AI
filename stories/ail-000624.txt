@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1x296ob/comment/pf0xjr2
+@M8gazine
+Same, and that's primarily what I use Claude for. It (and in my opinion most if not all modern "popular" LLMs, no matter whether they're American or Chinese) are fantastic at troubleshooting everyday stuff.
+
+I have no plans to make the billionth SaaS startup, nor do I have any plans to start submitting slop PRs to Github projects (they probably get enough of those already), I'm just happy I can use Claude to do stuff like figuring out how to make old games that crash at startup work, and slowly make things I myself use, like custom-made music players and stuff. Even Pro is perfectly fine for that purpose.
+
+It's very useful. Do I need Claude? Not really, I've managed to troubleshoot most things I've encountered in the past, and I don't really need custom programs or scripts. But just because I can do that, doesn't mean I enjoy tearing my hair out when something crashes for the 100th time.
+#date
+2026-10
+#tags
+daily-life, technology, creative-work, Claude

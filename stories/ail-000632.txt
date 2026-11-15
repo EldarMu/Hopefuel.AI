@@ -1,0 +1,17 @@
+https://www.reddit.com/r/ClaudeAI/comments/1x2tcxe/claude_helped_me_debug_bsods_and_get_a_free_ram
+@srpraveen97
+Claude helped me debug BSODs and get a free RAM replacement (in this economy?)
+
+I built a custom PC back in 2021 and recently started experiencing random BSODs (0x0A, 0x1E, 0x3B, 0x1A). A memory test failed with 10,000+ errors in under 4 minutes. Turns out both sticks in my G.Skill RAM kit had gone bad.
+
+With Claude's help, I tried isolation testing to narrow down whether the issue was faulty RAM or just improper seating. Once we confirmed the RAM was likely the issue, Claude helped me figure out the RMA process, which I knew absolutely nothing about.
+
+G.Skill replaced both sticks under their lifetime warranty, so I now have a brand-new RAM kit for $0 (well just shipping and tarrif costs, lol), despite the system being over five years old. Given the RAM prices, I'll gladly pay the tarrifs.
+
+Claude got a few things wrong along the way. But pretty stoked about the outcome and brand new sticks. Overall, great troubleshooting partner.
+
+That's all. Wanted to share my praise and no AI SaaS business was built.
+#date
+2026-10
+#tags
+technology, money-and-consumer, Claude

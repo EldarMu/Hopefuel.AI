@@ -1,0 +1,7 @@
+https://www.reddit.com/r/ClaudeAI/comments/1x296ob/comment/pf0amkc
+@Philipp
+100%! I rebuilt with Claude faster, leaner version of almost every Windows app I use by now. From Windows Explorer to Media Player, even Photoshop. They open quicker, have less legacy clutter (e.g. menus grow LONG in older software), and I can add any new feature I want and don't have in the legacy apps. Fun!
+#date
+2026-10
+#tags
+daily-life, technology, creative-work, Claude

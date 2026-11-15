@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1x296ob/comment/pf0cc5k
+@Sycosplat
+Yes! I fixed almost everything that annoyed me. Recently, the windows magnifier, it was so laggy, crashed the whole time, soft locked my PC, then I just had claude build me a better one in a few minutes and it was perfect.
+
+My Premiere Pro kept soft locking me in certain situations when I accessed a file picker, which forced me to end task and lose my progress. I had claude dig into what was happening, then it made me a small app that I can run to just... unlock it again. An annoyance I dealt with for over 2 years, gone in an afternoon.
+#date
+2026-10
+#tags
+accessibility, creative-work, technology, Claude

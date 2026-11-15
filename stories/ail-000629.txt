@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1x296ob/comment/pf0dy9i
+@ElephantsFlyAtDawn
+I got my Bulova wifi wall clock working again after the servers the cheap Chinese wifi clock movement was talking to stopped working.
+
+Claude wrote me a small script sending well formatted responses to the clock so it now syncs properly to network time again.
+#date
+2026-10
+#tags
+daily-life, technology, Claude

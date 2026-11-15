@@ -1,0 +1,14 @@
+https://www.reddit.com/r/ClaudeAI/comments/1x296ob/comment/pf0cys2
+@einsq84
+* I did a rewrote a printer driver for an older printer that wasn't supported by the newer apple ios.
+* Forked a mailcow alias extension for chrome and firefox to a newer versions. It now contains a picker for multiple domains. And it runs over telegram too because for mobile fone.
+* Did a lot for my homelab. Proxmox and home assistant automation and dead man switches.
+* Tweaked a lot of my home assistant automations like combining stream deck and automations.
+* Helped my doing my own iot with sensors.
+* made some "IronTimer" with automated tracking for my kettlebell training. Build in a home assistant display and i can switch to my IronTimer and use the hardware sensors that i wired to the system. Claude helped me to get this stuff together.
+* Made earlier this year some "Wolof-Translator" for my phone: Speech to text (Wolof, english, german) and text to speech. Funny thing: it works!
+* And for a very uncommon language (Mankanya) i wrote same translator. But based on pdfs from 1970s scaned books because no other sources existed in that volume.
+#date
+2026-10
+#tags
+accessibility, education, technology, Claude
