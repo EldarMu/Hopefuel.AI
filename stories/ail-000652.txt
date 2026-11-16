@@ -1,0 +1,11 @@
+https://community.monzo.com/t/coffee/10353/493
+@Ordog
+I received a generic error on my expensive Delonghi machine.
+
+Gemini helped me troubleshoot and it was caused by one of the fans inside that no longer worked. Again, with Gemini’s help I stripped the machine down, tested the voltage to the fan and ordered a replacement which took about 2 weeks to arrive from Europe.
+
+Fitted the replacement and it’s fixed! I dread to think how much this would have cost if I had called someone out, but it only cost me £15 for the new fan.
+#date
+2026-04
+#tags
+daily-life, Gemini

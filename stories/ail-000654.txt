@@ -1,0 +1,21 @@
+https://tweesecake.social/@goldberry/117567316441023611
+@goldberry@tweesecake.social
+2 and a half years in, and I still love AI for simply asking a question or creating a prompt, having an interactive experience, voice or text, and generally doing that.
+
+These days I'm deep, deep in Claude world! I've built a local second brain with it: a register of neat little tools that run on my machine and can look after everything from reading the back of a shampoo bottle to describing an image of some funky new clothing item I bought, to telling me if my shirt matches my trousers, to describing my physical surroundings when out and about, to describing an environment in a game.
+
+Claude does this via an API, which connects with other services and makes life so, so much easier!
+
+None of it would be possible without AI.
+
+AI gives me freedom, autonomy, and confidence that I didn't think I'd ever have, being fully blind.
+
+It lets me explore the world in ways that weren't open to me before, and it gives me a tiny bit of my independence back.
+
+Every time someone yells that "AI is ruining the world," I remember that it's literally giving me mine back.
+
+I'll take the good with the bad, any day.
+#date
+2026-11
+#tags
+accessibility, Claude

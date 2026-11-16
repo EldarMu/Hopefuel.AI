@@ -1,0 +1,9 @@
+https://news.ycombinator.com/item?id=37947806
+@LudoTheGreat
+I have hardcore ADHD and some very mild dyslexia. It has prevented me from being able to really code my entire life. I've always been able to understand small scripts and that has helped me piece stuff together, but never really build anything meaningful.
+
+ChatGPT has opened up an entirely new world to me. I have (somewhat) successfully created many working projects for my business and personal life. I've created multiple web scrapers, a full dashboard and reporting tool for my business, internal documentation generators, an inventory tracker for all of my home lab devices. I've written PowerShell and Bash scripts for work and personal use. It's become the workaround I needed for my "disabilities" and amplified my abilities to another level.
+#date
+2023-10
+#tags
+accessibility, ChatGPT

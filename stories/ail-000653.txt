@@ -1,0 +1,17 @@
+https://www.applevis.com/blog/lets-explore-how-ai-can-make-our-tech-more-accessible#comment-162748
+@Morgan_Watkins
+Lysette,
+
+Thank you so much for your recent piece about ChatGPT and AI.  I agree that this new world of artificial intelligence is transformative, and is a wonderful learning tool for blind folks like us.
+
+I use ChatGPT nearly every day, both for work and in my personal life.  I recently asked it to give me a recipe for chili that was based upon the contents of my refrigerator.  It not only gave me a delicious recipe, but warned me that one of the ingredients I had intended to use might be past its expiration date.  I also used it recently to describe a photo of an apartment that was for rent, and it gave me a very clear, detailed, and completely objective description of the space, including its layout, the style of the furniture, and the amount of natural light coming through the windows.
+
+I find that the more specific I am with my prompts, the better the results.  For example, when asking for a description of a photo, I will often ask it to describe the scene from the perspective of someone who is blind, and to focus on details such as colors, shapes, textures, and spatial relationships.
+
+I think the key to using AI effectively is to treat it as a partner, rather than an all-knowing oracle.  It is a tool to be used, not a replacement for human judgment and creativity.
+
+Thanks again for your wonderful article.  I look forward to reading more of your insights on this fascinating topic.
+#date
+2024-02
+#tags
+accessibility, ChatGPT

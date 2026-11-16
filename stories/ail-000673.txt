@@ -1,0 +1,7 @@
+https://bsky.app/profile/andeedo.bsky.social/post/3mv5cuxvqlc2y
+@andeedo.bsky.social
+Ok I am in a small epistemological crisis. I had a water filter fail at work and human tech support was completely unhelpful. I took photos, uploaded them to Gemini, and it diagnosed the issue and walked me through fixing it in under 10 minutes.
+#date
+2026-09
+#tags
+work, Gemini

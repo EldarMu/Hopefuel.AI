@@ -1,0 +1,17 @@
+https://news.ycombinator.com/item?id=39618062
+@willthereader
+Hi, I'm Will. I'm 24, autistic, and have OCD tendencies. I'm learning to code and this is my first public project. I’d really appreciate your feedback and encouragement!
+
+This project lets me solve some of my OCD problems online. There are a couple of parts of the forums SpaceBattles and Sufficient Velocity that trigger my OCD. One is knowing how many chapters a story has, because then I can't stop thinking about the chapter count and calculating how much I have left to read. Another is the page numbers at the bottom of the page, which triggers a similar reaction.
+
+I was able to use ChatGPT to write a couple of simple userscripts that hide the chapter counts and the page numbers. It was surprisingly easy, even with my limited coding experience. I just explained what I wanted to hide and it gave me the CSS and JavaScript to do it.
+
+I've put them on GitHub in case they're useful to anyone else: https://github.com/quoid/userscripts
+
+They work with Tampermonkey or Violentmonkey. The SpaceBattles script also works on Sufficient Velocity, because Sufficient Velocity used to be part of SpaceBattles.
+
+I find it relaxing not to have to worry about accidentally seeing the chapter count or the final page number. Maybe they’ll help one of you!
+#date
+2024-03
+#tags
+mental-health, ChatGPT

@@ -1,0 +1,21 @@
+https://news.ycombinator.com/item?id=48422978
+@TylerE
+I was formerly quite anti-AI but bought a cheap Claude plan just to play around with it a bit. First thing I built with it was this - https://github.com/tylereaves/onscreen-piano, in about an hour and a half with zero web development experience (and barely touching the code directly at all). This solves an issue I had in finding an on-screen piano to learn basic theory concepts with. Most of the ones I found were overcomplicated (designed for DAWs/recording) or only had a handful of keys and weren't resizable. A few had issues when using with a touchscreen.
+
+My next project was a 2d game with random terrain, physics, sound, music, multiple levels, a day/night cycle, a radar, and high scores. It took maybe 10-12 hours of total work over a couple days. Total code footprint was around 1600 lines, 90% written by Claude.
+
+My current project is a digital synthesizer, in the spirit of Native Instruments Reaktor, but with a simplified UI focused purely on subtractive/wavetable synthesis. It's about 80% done, and definitely stretches the limits of what a Claude-level agent can do alone, but with some human intervention and guidance, it's getting there.
+
+I've also built a handful of smaller utilities: a tool to rename files based on regex, a tool to convert a directory of images to a single PDF, a tool to convert a directory of audio files to a single MP3, and a few other things.
+
+I've been in tech for ~25 years, primarily in sysadmin/networking/security, but had essentially zero experience with JavaScript/TypeScript, CSS, HTML5 Canvas, Web Audio API, or React prior to this. I've always wanted to build these things, but the activation energy required to learn the syntax and ecosystems from scratch was just too high, especially with ADHD.
+
+Beyond coding, I've found it surprisingly helpful for dealing with my autism. I often struggle to understand the "unspoken rules" of social interactions, especially in professional contexts. I've started using Claude to review emails and Slack messages before sending them, asking it to explain how they might be perceived and suggesting ways to make them clearer or less blunt. It's like having a translator for neurotypical culture.
+
+I've also used it to help me process emotional situations. When I'm feeling overwhelmed or having a meltdown, I can dump my thoughts into it without worrying about judgment, and it helps me break down what I'm feeling and why, and suggests coping strategies. It doesn't replace a human therapist, but it's available 24/7 and doesn't require scheduling an appointment or paying $150/hour.
+
+I'm still skeptical of a lot of the hype around AI, and I worry about the societal implications, but for me personally, it has been an absolute game-changer for both my productivity and my mental health.
+#date
+2026-06
+#tags
+health, Claude

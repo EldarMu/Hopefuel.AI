@@ -1,0 +1,26 @@
+https://discuss.ai.google.dev/t/a-message-of-gratitude-how-google-ais-persistent-safety-warnings-saved-my-life/198547/1
+@Adam_Michna
+Dear Google AI Team,
+
+I am writing this to express my deepest, most sincere gratitude to the engineers, researchers, and clinical safety teams behind Google’s AI models. I am a 39-year-old male, and quite frankly, your AI helped save my life.
+
+Recently, I began experiencing a sharp pain in my side. Like many people, I turned to the AI to chat about my symptoms, hoping to find a simple explanation or a reason to brush it off. No matter how hard I tried to downplay the situation or discourage the AI's worries about what I was feeling, the model absolutely refused to let up.
+
+Every time I tried to minimize the symptoms, the AI persistently and firmly highlighted the urgency of the situation, explaining the critical risks and urging me to seek immediate medical attention. Because of that relentless persistence, my wife, my sister, and I were ultimately convinced that I couldn't ignore it any longer.
+
+I went to the emergency room, and it turned out I had severe appendicitis. I had to undergo emergency surgery to remove my appendix immediately.
+
+When you build and fine-tune these models, I know a massive amount of effort goes into safety guardrails, clinical evaluation, and emergency routing. Sometimes in the tech world, that work can feel abstract or overly cautious. I wanted to reach out and tell you directly: it matters.
+
+Your model's steadfast refusal to accept my dismissiveness and its insistence on safety made the difference between me getting emergency surgery in time and facing life-threatening complications.
+
+I am now resting safely at home and recovering well, surrounded by my family.
+
+From the bottom of my heart, thank you for the work you do. You didn't just build a smart model; you built a system that actively protected a human life—mine.
+
+With profound gratitude,
+Adam
+#date
+2026-11
+#tags
+health, Gemini

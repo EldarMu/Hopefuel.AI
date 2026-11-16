@@ -1,0 +1,38 @@
+https://news.ycombinator.com/item?id=44623075
+@ianberdin
+I’ve been programming for 18 years and have run into all sorts of problems. But probably the most important and hardest one—the biggest bottleneck for me, and I think for many others—is that the body can just burn out.
+
+Burnout is a very broad term that only vaguely describes what actually happened and why you can’t—or don’t want to—do anything.
+
+Usually, there is some unresolved psychological issue behind it: a long-standing grievance with an employer, an accumulated, unacknowledged creative exhaustion from working on the wrong thing, an identity crisis, impostor syndrome, an unspoken conflict with a colleague, a misalignment of personal values with the company's direction, and so on.
+
+And it turned out that LLMs are surprisingly good at helping with this.
+
+When I started feeling another wave of burnout creeping up recently, I decided to try something different. Instead of just trying to "push through" or taking a couple days off to stare at the wall, I opened Gemini and started typing.
+
+Not about code, but about how I was feeling. I described the frustration, the lack of motivation, the resentment I was feeling toward certain projects, the feeling that I was wasting my time, the anxiety about the future.
+
+And then I asked it to help me figure out what was actually going on.
+
+We ended up having a conversation that lasted several hours. Gemini asked clarifying questions, pushed me to be more specific, pointed out contradictions in what I was saying, and helped me see patterns that I hadn't noticed myself.
+
+It was like having an extremely patient, completely non-judgmental therapist who was also familiar with the software engineering industry and the specific pressures that come with it.
+
+By the end of the session, I had identified three specific, concrete issues that were driving my burnout, none of which were the things I had originally thought were the problem.
+
+More importantly, Gemini helped me develop an actionable plan to address each of them:
+1. A conversation I needed to have with my manager about my role and expectations.
+2. A side project I needed to stop working on because it was draining my energy without giving me anything back.
+3. A shift in how I was tracking my work to make my progress more visible to myself.
+
+I implemented that plan over the following two weeks, and the burnout lifted completely. I haven't felt this energized and motivated to code in years.
+
+I know people talk about using AI for therapy, and there are valid concerns about that. But for this specific kind of problem—structured self-reflection to debug your own brain when you're stuck—it has been incredibly powerful for me.
+
+The things I uncovered are fucking awesome. No one has ever helped me like that.
+
+LLMs don’t just help us write code—they help us discover our own problems. I’m absolutely thrilled and had to share.
+#date
+2025-07
+#tags
+mental-health, Gemini

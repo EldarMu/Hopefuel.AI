@@ -1,0 +1,13 @@
+https://bsky.app/profile/taylorfromhr.bsky.social/post/3lefw3fey7s2z
+@taylorfromhr.bsky.social
+One use case for ChatGPT that has been a game-changer for me: Context; dyslexia and I go way back. Getting through dense text is a struggle. 
+
+I dump text into ChatGPT and prompt it to reformat in a way that’s easier for me to read (bullet points, clear headers, highlighting key info, etc).
+
+I still use it daily to read emails, Slacks, etc. While it’s incredibly helpful, it has its limits. 
+
+It can summarize and clean up structure, but it can’t always capture nuanced emotional tone. But for just getting through the day without a migraine? Incredible.
+#date
+2024-12
+#tags
+accessibility, ChatGPT
