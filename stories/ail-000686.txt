@@ -1,0 +1,17 @@
+https://news.ycombinator.com/item?id=45732644
+@rubslopes
+A bit of a counterpoint. I've done 3 years of therapy with an amazing professional. I can't exaggerate how much good it did; I'm a different person, I'm not an anxious person anymore. I think I have a good idea of how good human therapy is. I was discharged about 2 years ago.
+
+Last Saturday, I was a little distressed about a love-hate relationship that I have with one of the things that I work with, so I tried using AI as a therapist. Within 10 minutes of conversation, the AI gave me some incredible insight. I was genuinely impressed. I had already discussed this same subject with two psychologist friends, who hadn't helped much.
+
+Moreover: I needed to finish a report that night and I told the AI about it. So it said something like, "I see you're procrastinating preparing the report by talking to me. I'll help you finish it."
+
+And then, in the same conversation, the AI switched from psychologist to work assistant and helped me finish the report. And the end product was very good.
+
+I was left very reflective after this.
+
+Edit: It was Claude Sonnet 4.5 with extended thinking, if anyone is wondering.
+#date
+2025-10
+#tags
+mental-health, Claude

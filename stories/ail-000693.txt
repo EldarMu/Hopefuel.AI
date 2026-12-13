@@ -1,0 +1,13 @@
+https://news.ycombinator.com/item?id=44656179
+@BuildTheRobots
+I've found some of my interactions with Gemini Pro 2.5 to be extremely surreal.
+
+I asked it to help me turn a 6 page wall of acronyms into a CV tailored to a specific job I'd seen and the response from Gemini was that I was over qualified, it was under paid and that really, I was letting myself down. It was surprisingly brutal about it.
+
+I found a different job that although I really wanted, felt I was underqualified for. I only threw it at Gemini as a moment of 3am spite, thinking it'd give me another reality check, this time in the opposite direction. Instead it hyped me up, helped me write my CV to highlight how their wants overlapped with my experience, and I'm now employed in what's turning out to be the most interesting job of my career with exciting tech and lovely people.
+
+I found the whole experience extremely odd. and never expected it to actually argue with or reality check me. Very glad it did though.
+#date
+2025-07
+#tags
+work, Gemini

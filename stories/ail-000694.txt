@@ -1,0 +1,7 @@
+https://news.ycombinator.com/item?id=46874158
+@throwforfeds
+Agreed, Anki has really helped me with learning new languages. The creation of cards was always a slog though, so recently I've been playing with an Anki MCP server hooked up to Claude. I can dump my iTalki lessons in, or ask Claude to make cards based on a song I've been listening to, etc and get a bunch of relevant cards generated for me. It's honestly been kind of magic.
+#date
+2026-02
+#tags
+education, Claude
