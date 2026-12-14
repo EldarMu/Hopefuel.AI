@@ -1,0 +1,15 @@
+https://www.reddit.com/r/ChatGPT/comments/1x0mn6l/chatgpt_helped_my_dad_turn_the_stories_he_repeats
+@Dry_Adhesiveness_91
+ChatGPT helped my dad turn the stories he repeats into stories we can keep
+
+My father tells the same story about missing a ferry in 1978 every time the family has dinner. We tease him about it, but none of us had ever written it down.
+
+I recorded him telling the story, transcribed it, and asked ChatGPT to organize the transcript without changing his phrases. The first version made him sound like a polished travel writer, which he absolutely is not.
+
+We tried again with one rule: keep the repetitions that sound like him and only fix places where the meaning is unclear. The result was three readable pages that still included his favorite line about “the world’s slowest taxi.”
+
+AI didn’t create the memory. It removed enough friction for us to preserve it while he could still correct the details.
+#date
+2026-10
+#tags
+family-and-relationships, ChatGPT

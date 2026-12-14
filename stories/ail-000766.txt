@@ -1,0 +1,11 @@
+https://x.com/wamengher/status/2119169345225961805
+@wamengher
+Dead light, dead switch, dead outlet at one of my rentals.
+
+Took photos. Asked Claude. Turned out someone had wired the outlet wrong: a black wire on the neutral side, the whites left disconnected.
+
+Fixed it myself. Lights on.
+#date
+2026-11
+#tags
+daily-life, Claude

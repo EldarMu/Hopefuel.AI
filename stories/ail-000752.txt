@@ -1,0 +1,25 @@
+https://x.com/vanessavc27/status/2107260277330718903
+@vanessavc27
+My first post on X feels like the right place to share something personal that has shaped how I think about AI in education.
+
+My son Maxi has dyslexia. Like many NYC parents, I’ve seen how difficult it is to find specialized support through the school system, and how expensive private intervention can be.
+
+So I turned to AI and built something for him.
+
+Using Claude, I created the learning app in this video, tailored to Maxi’s needs and informed by established approaches such as Orton-Gillingham.
+
+AI isn’t doing his work or replacing his teachers and specialists. It’s helping him learn.
+
+That’s why NYC’s one-year moratorium on student-facing generative AI through 8th grade deserves a nuanced conversation. I understand the concerns: privacy, cheating, overreliance, screen time and preserving human connection in education. I’ve worked in ML/AI for the past eight years and think deeply about both its risks and potential.
+
+The policy appropriately allows exceptions for assistive technology for students with disabilities. Maxi’s experience shows why that distinction matters.
+
+A student asking AI to complete an assignment and a parent using AI to build a personalized learning tool for a child with dyslexia are fundamentally different uses of the same technology.
+
+@ZohranKMamdani, as NYC studies AI in education this year, I hope families like ours are part of the conversation.
+
+We should protect children from harmful uses of AI without regulating away tools that can help them learn.
+#date
+2026-10
+#tags
+education, accessibility, Claude

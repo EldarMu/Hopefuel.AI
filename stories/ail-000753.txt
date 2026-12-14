@@ -1,0 +1,15 @@
+https://x.com/JBerri0s/status/2111228727044501770
+@JBerri0s
+Thanks to a post by @focusotter about being a superhero as a parent dev by helping your child improve on a skill they are finding trouble in, I have used Gemini 4 Argon to cook on an app to help my 8yr old son who suffers from dyslexia to overcome it. 
+
+For context, he is in 3rd grade and reading at a kindergarten level still with writing at 1st grade level. We have been asking ourselves how we can help him, what is setting him back, and by God's love and goodness we have been receiving answers. But I feel like I can do more, so I was encouraged yesterday to just do a thing. @aarondfrancis' mantra, "you can do a thing" came to mind as well. I am not building this educational tool to impress anyone, but to help my son succeed. He is naturally gifted as an athlete but his learning disability has been his worst enemy.
+
+What is so cool about this app, is that not only does it have various settings that improves a dyslexic child's view of the content to reduce and help overcome the cognitive overload. Another cool feature is that the app is programmed to follow our state's reading, writing, and math standards, here in Nebraska. We can print out a report as well that we can hand to his IEP teacher, so we can discuss any potential modifications to his IEP plan and wins.
+
+More to come on this. I will be testing it out with him over the weekend and get realtime feedback from him and also my wife. 
+
+#ParentDev #Dyslexia
+#date
+2026-10
+#tags
+education, accessibility, Gemini

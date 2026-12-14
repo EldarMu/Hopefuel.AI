@@ -1,0 +1,15 @@
+https://x.com/VladTheInflator/status/2110488740598583598
+@VladTheInflator
+Go to Veterinarian, something is wrong with my dog.
+
+"I dunno, we can run tests."
+
+Me:  "hey Grok something is wrong with my dog, here's a picture."
+
+Grok:  "This isn't advice, but it looks like this and you could try this."
+
+Dog fixed.
+#date
+2026-10
+#tags
+animals-and-nature, Grok
