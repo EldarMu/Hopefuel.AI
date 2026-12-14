@@ -1,0 +1,13 @@
+https://news.ycombinator.com/item?id=50268201
+@DennisP
+Help with health issues is turning into a big one.
+
+My mother-in-law has a complicated set of medical conditions and sees half a dozen different doctors. Fable with max thinking came up with a bunch of interactions between drugs and conditions that her doctors hadn't considered. We've run its recommendations by one doctor so far and he agreed with everything.
+
+My brother has one friend who used a frontier AI to diagnose his wife's uncommon cancer, and insisted on a test for that. It was correct and she's fine now since they caught it early. Brother has another friend whose wife had back pain after surgery; medical team didn't find what was wrong, he uploaded the scan, and the AI said "oh they left in a staple," which turned out to be correct.
+
+I've started using it to work on a cookbook for the medically prescribed diet I'm on.
+#date
+2026-10
+#tags
+health, Claude

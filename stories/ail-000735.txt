@@ -1,0 +1,18 @@
+https://x.com/sethrose/status/2118159177100955960
+@sethrose
+I had cancer in 2023, so my memory has been absolute shit since chemo. I kept forgetting details from calls or things I meant to write down.
+
+So I automated it. 🤷♂️
+Now I can just ask @Muse what I forgot.
+
+Since I'm in a one party consent state, Cube ACR auto-records my calls.
+
+Then, every 10 min, a script pulls the recordings & Voice Memos from my Samsung Galaxy S26 Ultra and runs them through 4 transcription models.
+
+Once finished, Claude automatically reviews, merges and sorts the transcripts into my notes.
+
+Everything syncs to Google Drive, where my @Muse can access it and answer any questions and help me keep track of my life.
+#date
+2026-11
+#tags
+health, Claude

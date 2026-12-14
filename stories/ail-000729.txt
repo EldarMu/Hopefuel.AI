@@ -1,0 +1,13 @@
+https://x.com/davepl1968/status/2120671373236576488
+@davepl1968
+Had an MRI yesterday.  My healthcare provider doesn't provide a way to download the scan; only individual slices.  In the olden days, you could get a CD!
+
+So, I went home and wrote a quick and dirty app wth Codex to download and reassemble each one of the hundreds of slices.  Then I had ChatGPT review the MRI and produce a radiological report.
+
+Which turned out largely similar to what the human radiologist found, give or take.
+
+Still cool that, thanks to AI, you can download your diagnostic data and sanity-check your doctors!
+#date
+2026-11
+#tags
+health, ChatGPT, Codex

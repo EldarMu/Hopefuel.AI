@@ -1,0 +1,11 @@
+https://x.com/nishikawa7863/status/2116245368912707988
+@nishikawa7863
+A very large company filed a UDRP to take my domain, held since 2017.
+
+No lawyer. I represented myself; agents did the case work, with Claude, Codex and Gemini as separate judges.
+
+Three weeks later: dismissed with prejudice. They can't refile.
+#date
+2026-10
+#tags
+law-and-bureaucracy, Claude, Codex, Gemini

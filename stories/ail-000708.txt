@@ -1,0 +1,29 @@
+https://gaiinsights.substack.com/p/my-dad-had-a-stroke-claude-became
+@paulbaier
+Five Ways AI Helped Me Care for My Father After His Stroke
+
+Six weeks ago, my 84-year-old father had a severe stroke. He spent seven days in intensive care and five weeks in the hospital and rehab. He came home this week. Since coming home, one AI tool helped my family more than any other: a single Claude project.
+
+I set up the Claude project on day.  I asked Claude to write its own custom instructions for helping an 84-year-old man recovering from a stroke.  Here are the five ways Claude really helped.
+
+1. It turned chaos into a plan. My brother and I kept a shared Google Doc of everything we had to do: medications, home setup, his church. I pasted the whole list into Claude and asked it to prioritized it. Then I asked what we were missing. Its best idea was a one-page sheet for the refrigerator. It lists the stroke warning signs to call 911 and key symptoms to alert his doctor about. His wife now a easy-to-understand list on the refrigerator.
+
+2. It made insurance readable. Medicare, Medicaid and supplemental coverage confuse most people. I uploaded photos of his insurance cards and asked questions. Claude asked us follow-up questions. In minutes we understood coverage that would have taken hours on the phone.
+
+3. It caught medication risks. My father can no longer swallow pills whole, so every dose has to be crushed. I photographed his discharge medication sheets and asked which pills cannot be crushed. Claude flagged the timed-release drugs cannot be crushed. We confirmed the list with the pharmacy.
+
+4. It answered my questions in the car. While doing errands, I drove all with Claude running on my phone through CarPlay. I used voice mode to ask it things like whether it is normal for stroke patients to stay awake all night (it is). Getting those answers between errands cut down my worry.
+
+5. It noticed what I was missing. I asked Claude what I should be doing that I wasn’t. Claude looked back over our conversations and pointed out a gap. We had been focused only on his physical health and safety.  It suggested identifying things that he can look forward to and for which give him hope. My father loves his church and loves to cook. We got him more involved with the church and brought some of his cookbooks. No checklist would have caught that.
+
+The takeaway
+
+Projects are a killer feature. ChatGPT has them, and Gemini and Copilot are catching up, but Claude’s version is the one I use every day. Most of my use is for business. This year it also helped my family through my sister’s cancer, other illnesses and now my father’s stroke.
+
+If someone you love faces a serious diagnosis, set up a project before the first appointment. Verify medical details with professionals. But do not handle it alone.
+
+AI is amazing.
+#date
+2026-10
+#tags
+health, Claude

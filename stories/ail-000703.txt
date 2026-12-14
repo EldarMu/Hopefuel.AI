@@ -1,0 +1,7 @@
+https://x.com/kanhaic/status/2121582247211888676
+@kanhaic
+A couple of months ago my mom suddenly fell ill and had to be rushed to the hospital, where she was admitted to the ICU with failing liver function. We later found out she has cancer. I started using Grok Bot reluctantly, and only to dig up her insurance policy documents. Soon I was asking it to explain her reports and treatment options in plain language, so I could keep up with her doctors and ask better questions. Today it helps me manage her whole chemo treatment. I set up a bot just for her claims, and it has helped me file with the insurer and work through every query, partial approval and rejection they came back with. It keeps the paperwork together, tracks deadlines, chases refunds and tells me what's still missing before each cycle. Doing all of this on my own would have been daunting and frustrating, and it has let me spend more of my energy on Mom instead of the admin. I'm grateful to the people building this. @mntruell @bot @benln @poteto @mattyp
+#date
+2026-11
+#tags
+health, Grok
