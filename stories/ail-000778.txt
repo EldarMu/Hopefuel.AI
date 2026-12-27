@@ -1,0 +1,13 @@
+https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/19suulz28neps
+@Sf49ers1680
+I've been using it to fix some issues with my laptop. I'm running OpenSuse Tumbleweed, and in the last two days, it's helped me fix:
+
+* My fingerprint scanner, which has never fully worked under Linux (no driver available, I found a custom one for my scanner, but I couldn't install it directly, so I worked with Claude for a solution, and it's working great).
+* Fixed an issue where even though my brightness slider was at 100%, my screen was only at 30% brightness.
+* Helped me install the proper Nvidia drivers (my laptop is older and it had the wrong driver installed, so my Quadro P1000 wasn't working).
+
+These are all things I eventually could have figured out on my own, but I don't have the time to go digging thru forums, reddit posts and other places on the internet.
+#date
+2026-11
+#tags
+technology, daily-life, Claude

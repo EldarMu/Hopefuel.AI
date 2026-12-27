@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/19sv0t9q81a9x
+@KnoxCastle
+Recently, I fed the sample papers from an upcoming state test into Claude and got it to build me a fortnite themed game where you answer questions to defeat other players. I got it to generate a bank of questions that build the skills necessary for the test.
+
+At other times I've asked claude to build me a game to master time tables but based around rescuing turtles.
+
+So basically anything we need to learn I can tailor a game around their interests.
+#date
+2026-11
+#tags
+education, family-and-relationships, creative-work, Claude

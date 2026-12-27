@@ -1,0 +1,13 @@
+https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/19sw4wfba075u
+@KnoxCastle
+I download the video from youtube using, I think it's ffmpeg (whichever tool Claude recommended), then I upload to my google drive (using a tool Claude recommended). That can all be done with a command line with the right tool installed. So I'm lazy and I generally just ask Claude to find me a good recent video that would be a candidate to turn into an ebook and give me the command line to download and put in my google drive.
+
+The only thing I can't get it to automate (although it should be able to - I'm probably just not doing it right) it to connect to the video in google drive using the claude connector. For some reason it only works when I manually make the video available for everyone.
+
+Then it just goes off and spends 20 minutes creating a cool little epub file which is just the youtube video but transcribed with lots of screenshots but with amped up vocab and reading level and transformed into a book format.
+
+Easy to do. Endless highly engaging reading material for a child custom designed to improve their vocab and reading level.
+#date
+2026-11
+#tags
+education, family-and-relationships, accessibility, Claude

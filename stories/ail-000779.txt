@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/19suj8vu1exj6
+@Natural-Fly-2722
+Right now i'm using it to help sort through a decade and a half of poorly organized hard drives and bring all my unfinished music demos into one spot, as well as organize the rest of my files. Last week I vibe coded a button in my music editing software that just opens a random demo from my huge pile unfinished ideas so I don't have to look at hundreds of folders to decide what to work on. 
+
+I got a lot of help from Claude to get through some self-employment taxes, and I frequently ask for things like measuring how a song I'm working on stacks up to industry-standard metrics.
+#date
+2026-11
+#tags
+creative-work, daily-life, money-and-consumer, Claude

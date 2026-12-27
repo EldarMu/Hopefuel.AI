@@ -1,0 +1,7 @@
+https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/19sxemwgmxgzl
+@stardust2626
+designer here, zero coding background. the biggest thing for me has been building my own apps. right now i’m working on a dream journal with its own landing page, and a creative writing app where you write in cards (kinda like google keep) that branch into different paths, with export to kindle and print. stuff i’d never be able to build alone a year ago. i do the product thinking and the design, claude handles the code and explains what it’s doing so i actually learn along the way
+#date
+2026-11
+#tags
+creative-work, education, technology, Claude

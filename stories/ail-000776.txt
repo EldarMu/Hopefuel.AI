@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1xzvltr/non_coders_what_are_you_using_claude_for/19svjn6ffpmpw
+@Mr-Measure-Twice
+Non-coder here.
+
+Right now, Claude has helped me setup an amateur radio Net Control roster. Currently, it's a simple html file, but I am expanding the requirements to eventually have a reporting component so I can track the folks who haven't checked in for 4 or more weeks. They will remain in their spot, but net control operators will not see them, saving some time for the net.
+
+Ultimately, it will have an Apple and Android app and a full-featured website with net control operators having a login allowing them to manage the roster.
+#date
+2026-11
+#tags
+community, education, technology, Claude
