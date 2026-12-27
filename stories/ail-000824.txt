@@ -1,0 +1,13 @@
+https://x.com/drstevenvet/status/2122461943944315121
+@drstevenvet
+My practice management software, Shepherd, sucks at one thing I do every day: getting lab results to owners.
+
+About half the texts never showed up. When one did, the owner couldn’t see much.
+
+So I had to build my own. I’m a vet, not a programmer. Three days with Claude, a few minutes at a time.
+
+Here’s what owners get now 👇
+#date
+2026-11
+#tags
+work, animals-and-nature, Claude

@@ -1,0 +1,7 @@
+https://x.com/jamzdotnet/status/2122524966713442628
+@jamzdotnet
+First, I prompted Grok Bot to call the W Hotel in NYC to explain why I couldn't make it to NYC because of Amtrak issues. They handled it all, spoke with the front desk, explained the situation, and got an exception for a refund. I entered the prompt, walked away, and that was it.
+#date
+2026-11
+#tags
+money-and-consumer, daily-life, Grok

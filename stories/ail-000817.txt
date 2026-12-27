@@ -1,0 +1,21 @@
+https://x.com/minhasv/status/2122161313317056834
+@minhasv
+I had a problem signing our son up.
+Somehow IRS&SSA mixed up his details.
+No one seemed to know what to do.
+Wasted hours on the phone.
+
+Grok actually helped (hope it helps others):
+
+Go to IRS . Gov
+Signup as an individual
+Get verified with ID . me
+Under forms file form 4547 for your child.
+
+Done.
+
+Pretty easy
+#date
+2026-11
+#tags
+law-and-bureaucracy, family-and-relationships, Grok
