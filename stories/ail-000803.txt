@@ -1,0 +1,8 @@
+https://x.com/LiftFromSpiral/status/2122025056062812215
+@LiftFromSpiral
+Necroing an old thread!!! Win for Grok.
+It escalated emails back and forth with Sutter. First an official request to re-code it as a form appointment instead of a new patient visit. Sutter took over a month to reply with a generic denial that addressed none of my points. In that same month they also sent the bill to collections. Grokbot then escalated to patient services (local and corporate), laid out the issue again, noted the month-long non-response, and pointed out that they’d already sent it to collections before addressing the dispute. 2+ months and multiple escalations later, the bill dropped from $270 (new patient visit) to $18 (form fill). The amount of jargon, coding knowledge, and time this would’ve taken is near insurmountable (especially for a plebeian like me) without AI.
+#date
+2026-11
+#tags
+law-and-bureaucracy, money-and-consumer, Grok

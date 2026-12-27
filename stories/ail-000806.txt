@@ -1,0 +1,16 @@
+https://x.com/SwingTraderQ/status/2121994122047455666
+@SwingTraderQ
+$googl 's gemini has improved a lot recently.   I've been using chatgpt and claude most of the time, but recently i start to use google's gemini a lot more.
+about 2 weeks ago, i had some disagreement with a medical provider for my daughter. The medical provider sent me a threatening message: we will tell your insurance company you are acting against our medical advice.
+
+I don't know what that means so i called my dauther's main doctor's office and asked for their advice.  a nurse told me that it should not mean anything; but when i asked for reassurance whether this would mean I would be liable for any of the treatment's medical bill, she said she is not sure and she will have to check with someone and then call me back.
+
+while i was waiting for the nurse's reply, i asked chatgpt what does that "acting against our medical advice" implying, chatgpt gave me like 5 different paragraph reply and asked me for more information.   so i turned into google Gemini, it just gave me a very affirmative answer: no, you will not be liable for any of the treatment medical bills.
+
+so i told that medical provider that yes i want to proceed with my decision.
+
+About 4 hours later, the nurse at my daughter's primary doctor's office called me back and gave me the same answer as Gemini just did.
+#date
+2026-11
+#tags
+law-and-bureaucracy, health, Gemini
