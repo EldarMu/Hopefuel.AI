@@ -1,6 +1,46 @@
-https://x.com/rohanpaul_ai/status/2037530466115551739
-@rohanpaul_ai
-His 62-year-old uncle in India had dialysis, diabetes, hypertension, stroke history, and severe migraines that happened only when he lay down to sleep. Multiple specialists saw him. Nobody could explain why the headaches were positional. Claude created a structured diagnostic roadmap, picked the right CPAP machine, explained every setting, and even wrote maintenance instructions in Gujarati. A $317 CPAP machine advised by Claude solved what years of specialist visits couldn’t.
+https://www.reddit.com/r/ClaudeAI/comments/1s41fny/25_years_multiple_specialists_zero_answers_one
+@the_kuka
+25 years. Multiple specialists. Zero answers. One Claude conversation cracked it.
+
+My 62-year-old uncle in India:
+
+- Kidney failure (on dialysis 3x/week)
+- Diabetes
+- Hypertension
+- Stroke 6 years ago
+- Severe migraines ONLY when lying down to sleep
+
+Doctors tried: neurologists, nephrologists, brain MRI, blood thinners. Nobody could explain the positional headache pattern.
+
+I brought everything to Claude. Over several days:
+
+- Claude identified the key clue everyone missed, the headaches are positional (lying down triggers them)
+- Pulled research showing 40-57% of dialysis patients have undiagnosed sleep apnea
+- Read his brain MRI report I uploaded, flagged relevant findings other docs overlooked
+- Asked about snoring. Answer: loud snoring for 25 YEARS. Daily afternoon sleeping for 25 YEARS.
+- Calculated STOP-BANG score: 6-7/8 (very high risk)
+- Created a complete consultation brief for the pulmonologist
+- Translated a home care plan into Gujarati (my native language) for family
+
+We got the sleep study done.
+
+Results were alarming:
+→ Breathing stops 119 times per night
+→ Oxygen drops to 78% (dangerously low)
+→ 47 oxygen desaturations per hour
+→ 28 minutes per night below safe oxygen level
+
+We put him on CPAP. Headaches gone.
+
+25 years of loud snoring and daily exhaustion. Every doctor attributed it to "dialysis fatigue" or "age." It was sleep apnea the entire time, potentially causing his hypertension, contributing to his stroke, and definitely causing his headaches.
+
+The sleep apnea had been hiding in plain sight for 25 years, in his snoring that our family joked about, in his afternoon naps we thought were normal.
+
+Claude didn't just identify the problem. It created a structured diagnostic roadmap, explained which specialist to see first, what tests to request, what questions to ask, picked the right CPAP machine, explained every setting, and even wrote maintenance instructions in Gujarati (my native language).
+
+A ₹30,000 CPAP machine solved what years of specialist visits couldn't.
+
+AI didn't replace his doctors. But it connected dots across nephrology, neurology, pulmonology, and ENT that no single specialist was doing.
 #date
 2026-03
 #tags
