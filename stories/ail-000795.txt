@@ -1,0 +1,67 @@
+https://www.reddit.com/r/sarcoidosis/comments/1rz12un/asymptomatic_and_incidental_diagnosis
+@Greenhound386
+Asymptomatic and incidental diagnosis
+
+I was recently diagnosed with sarcoidosis after a year of uncertainty and the obligatory lymphoma scare. I'm putting this out there as a reference for other people in my situation. I have been asymptomatic this entire time - and still am - and have shown complete biological stability throughout all of the imaging and blood panels done throughout the year.
+
+As I would try to find information online, there was one paradox that kept bothering me: I read a ton about sarcoidosis being underdiagnosed because it can be asymptomatic and spontaneously resolve, and that even a decent percentage of folks with confirmed sarcoidosis have a good chance of spontaneous remission. But, when I would try to find personal stories from people with this experience, I couldn't find any. I'd more commonly find stories from people with a wide range of symptoms over very prolonged periods of time, albeit many that were very manageable with the right medication. It was hard for me to acknowledge the selection bias that those people without symptoms were far less likely to share their stories than people that were dealing with real challenges.
+
+That all said: I genuinely empathize with those of you that have had challenging battles with sarcoidosis. The 'what if' is scary enough; dealing with symptoms and ailments that impact your quality of life would be so much worse.
+
+Ultimately, this post is for those folks that are starting their journey towards an incidental diagnosis and have no symptoms or very mild ones.
+
+For reference, I am a 39/M.
+
+February 2025
+
+I was in a pretty significant motor vehicle accident and had some imaging done to assess a concussion. Doctors found some lung nodules and enlarged lymph nodes in my chest incidentally.
+
+Blood panel unremarkable.
+
+May 2025
+
+Additional CT scan with contrast. No changes - all nodules and enlarged lymph nodes still present and the same size.
+
+July 2025
+
+Did an EBUS biopsy of just the chest lymph nodes. Doctor was very candid and said they didn't get an ideal sample, but from what they got, they felt reasonably confident ruling out malignancy. Ultimately, they found nothing, though, so the mystery prevailed.
+
+September 2025
+
+A small bump around the parotid gland on my right cheek appeared. It was hard and painless.
+
+December 2025
+
+Additional CT scan with contrast. No changes - all nodules and enlarged lymph nodes still present and the same size.
+
+Ultrasound of the bump on my cheek - proved to be an enlarged preauricular lymph node.
+
+More blood panels - including some specific to cancer screening - and all unremarkable.
+
+February 2026
+
+I had a PET scan done, and it showed significant metabolic activity in my lungs and chest. SUV values were high.
+
+I had a Robotic Bronchoscopy Biopsy done shortly after, and finally, the doctors found non-necrotizing granulomatous inflammation in my lung nodules and lymph nodes. Sarcoidosis confirmed!
+
+Throughout this entire time, I have had no symptoms of anything. This entire journey has been due to an incidental finding via imaging a year ago. Ever since the PET scan, the narrative from my doctors was strongly leaning towards lymphoma.
+
+Doctors will hate this, but I was heavily leaning on ChatGPT to walk me through the range of possibilities. Blood panels, radiology reports, imaging - pretty much any reliable data point I could feed it. The operative word there is 'reliable'. ChatGPT was leaning towards sarcoidosis the entire time, and my doctors were largely dismissive of it. Knowing what to ask it is an art itself; it didn't automatically connect every dot. For example, I noticed my lymphocytes (blood panel) were stable, but they were on the low side of normal. I asked ChatGPT about that, and it said it was very consistent with sarcoidosis and my lack of symptoms. Active and aggressive sarcoidosis would be most likely to show very low lymphocytes. A mild and stable sarcoidosis would be most likely to sit in the lower range of normal (my presentation). Lymphoma would likely show significantly higher values. That's just one example of so many little patterns that ChatGPT thought fit sarcoidosis as the most likely culprit, and my doctors didn't mention them at all. It did proactively flag my PET scan symmetry as a better fit for sarcoidosis as well; lymphoma can present a little differently. That said, radiologists will typically lean towards a worst case scenario in order to be conservative and to support the need for a biopsy, so their report only mentioned lymphoma and omitted any reference to sarcoidosis.
+
+Anyway, I know that's a lot! I am in the 'watch and wait' phase. Barring symptoms suddenly presenting themselves, I'll get a CT done in September to see what things look like. I'm optimistic that over the next 1-2 years, lymph nodes will slowly reduce back to normal size, lung nodules will mostly or completely disappear, and metabolic activity measured via a PET scan will return to normal. Given that I have no symptoms and that the sarcoidosis has remained completely biologically stable for at least 1 year now, I have the most favorable odds of achieving remission (or at least not having the disease becoming chronically aggressive).
+
+In order of likelihood, these are the range of outcomes I had identified, and they're ranked from most likely to least likely:
+
+#1 Sarcoidosis. I was hoping for this. Incurable with a wide of outcomes, but also possible to spontaneously go into remission (especially with my presentation).
+
+#2 Indolent lymphoma. Incurable cancer, but highly treatable with relatively unchanged mortality rates. Most likely to be a 'when' and not 'if' for treatment; it would be most likely to eventually present symptoms in some capacity. This cancer does respond well to treatments, though, and advances are being made in this space quickly. But, I was terrified of the 'uncurable cancer' language and the uncertainty of when and how it would start to show itself.
+
+#3 Aggressive lymphoma. Highly unlikely in my case given the 1-year+ of no symptoms and normal blood panels; this would usually show itself by then. However, this is a highly curable cancer with excellent overall odds.
+
+All 3 options had pros / cons and wouldn't have been death sentences. It's just way scarier not knowing which bucket you fall in and having such a wide range of scary-sounding things being a possibility.
+
+So, for those of you that fall in that bucket of incidentally finding enlarged lymph nodes and/or lung nodules: stay calm! A biopsy is the only way that you're going to know for sure. Sarcoidosis is a true wildcard, and very little is known about it. Do your best to inform yourself about is as you pursue a formal diagnosis, and good luck!
+#date
+2026-03
+#tags
+health, ChatGPT

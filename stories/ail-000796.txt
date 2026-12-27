@@ -1,0 +1,37 @@
+https://www.reddit.com/r/ClaudeAI/comments/1r2ku2x/claude_deduced_my_medical_anomaly_that_doctors
+@WarmRoom4024
+Claude deduced my medical anomaly that doctors had missed for years, and potentially saved my future kids from a serious genetic condition
+
+I'm a bit of a data nerd. I've got medical test results going back to 2019, all in structured CSVs uploaded onto a separate project on Claude, and after each new report ( i need to get one every 3-4 months), I ask Claude if there are improvements, changes that need to be addressed.
+
+The latest iteration, was the first time I did this with Opus 4.5.
+
+Claude knows, that my wife and I are starting to try having a baby. And it flagged a particular metric that could've been disastrous.
+
+Medical reports like Thyrocare, Orange health etc. , are point in time observations. If you feed a single report in, or show it to a doctor, they often have over a hundred different metrics and it is laughably easy to miss something. (A concern that I had recognized and the reason that I had started that particular Claude project to begin with)
+
+Opus 4.5 flagged something I'd never thought twice about. My MCV and MCH have been consistently low for years - like, every single test - but my hemoglobin was always normal. And they were trending downwards. Doctors never mentioned it. Everyone probably figured if hemoglobin is fine, who cares about the other numbers ( Including myself  - not holding any doctors responsible. They are only human).
+
+Opus was absolutely sure, given the numbers that my test patterns were distinctive of Beta Thalassemia Minor ( not intermediate/major because im in my mid 30's and alive with no intervention). Knowing that we were trying to conceive and my reports were screaming Beta Thalassemia Minor, Opus said it was not optional to get it confirmed. The reason being that if my wife also has this trait, then there was a genuine, non trivial risk of our baby getting Beta Thalassemia Major. Which is a nightmare to deal with. Lifelong blood transfusions and a rough childhood.
+
+I didn't share all this with my wife immediately. I got it tested. God bless Thyrocare. Dude showed up in an hour. Test cost 570 INR ( ~$6). And next day, I got a confirmation.
+
+I had the trait.
+
+HbA2 at 5.8%, where normal is under 3.5%
+
+My first 5 second reaction was mild panic. But then I remembered that I had shared my wife's blood report from a while back with Opus. And it had come out normal. I shared this with Claude and asked if we can continue to try conceiving as the ovulation date was approaching. Opus said it was IMPERATIVE that we get her tested before any more trying. That a normal Hb blood report didn't confirm it.
+
+We got her tested the same day i got confirmation. And a day later, we got confirmation that she is indeed normal. And now, the genetic risk, is only to pass down my minor trait, which, if my child has, will have to have their partner tested when the time comes.
+
+This entire episode - the pattern recognition across 7 years of health data - the context awareness of the user trying to get pregnant, a spot on diagnosis, understanding and conveying the genetic implications and what tests to order with the level of urgency - All of it, came from Opus.
+
+Now, I've been a power user of generative AI since Dec 2022. I use it daily. To code, generate ideas, generate a funny cartoon once in a while. I've even used it for minor health and nutrition stuff as well to great effect. But this episode, left a very powerful mark on me. This could have been disastrous. And the data would have been right there.
+
+It feels weird to be so thankful to a bunch of matrix multiplications. But here we are...
+
+Anyway, Thought people should know this is a possible use case. Keep your medical records. Scrub your PII and Upload them. Ask questions. It might matter more than you think.
+#date
+2026-02
+#tags
+health, Claude
