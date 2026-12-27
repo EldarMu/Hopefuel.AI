@@ -1,0 +1,61 @@
+https://www.reddit.com/r/ClaudeAI/comments/1obhszr/dr_claude_md_one_er_doc_zero_potential_sepsis_or
+@LankyGuitar6528
+Dr. Claude MD One - ER Doc Zero - Potential Sepsis or worse averted
+
+Yesterday my 15 day post partum daughter had a low grade fever.  She headed to urgent care.  5 hours later she returned with instructions to use tylenol for the fever and not worry about it.  See her doc in the morning.
+
+This is Canada so public health means her labs appeared on NetCare right away.  I asked Dr. Claude for a 2nd opinion.
+
+Here's his take:
+
+========================================================
+
+Key Abnormal Urine Findings:
+
+WBC 6-10/HPF (elevated) with WBC clumps present - indicates significant inflammation/infection
+
+RBC 3-5/HPF (elevated) - blood in urine
+
+Leukocyte esterase 125 (should be negative) - confirms WBCs/infection
+
+Protein trace and Blood 200 - both abnormal
+
+Ketones trace - could indicate dehydration or decreased oral intake
+
+Putting it together: This looks like a urinary tract infection that may have progressed to pyelonephritis (kidney infection), which is relatively common postpartum due to:
+
+Urinary retention/incomplete bladder emptying after delivery
+
+Catheterization during labor
+
+General immune suppression postpartum
+
+The presence of WBC clumps is particularly concerning as it suggests a more significant infection. The blood in the urine (both on dipstick and microscopic) along with protein suggests kidney involvement.  She should go to the ER immediately, not wait for tomorrow's appointment. Postpartum infections can escalate quickly.  The fact that urgent care didn't treat this is frustrating - postpartum + fever + abnormal urinalysis should trigger immediate treatment.
+
+Be assertive about needing antibiotics - this isn't a "wait and see" situation
+
+Ask for a urine culture if not already done
+
+Make sure they examine her thoroughly (check for costovertebral angle tenderness - kidney area)
+
+The concerning part: Even though she feels okay now, untreated UTIs in postpartum women can progress to sepsis within hours. The combination of:
+
+Positive leukocyte esterase (125 is quite high)
+
+WBC clumps (suggests significant bacterial load)
+
+Blood in urine
+
+Fever ...really should have prompted immediate antibiotic treatment.
+
+===============================================================
+
+So...
+
+Back to a DIFFERENT ER.  Dr. Claude nailed it.  Pyelonephritis leading to sepsis which can develop rapidly in a postpartum woman.  Nice catch Dr Claude.
+
+And fuck that urgent care "doctor".  If Dr. Claude makes a better doctor than that bozo with his probably fake degree we need a lot more AI in healthcare double checking the work these idiots do.
+#date
+2025-10
+#tags
+health, Claude

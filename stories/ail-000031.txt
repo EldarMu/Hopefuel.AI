@@ -1,31 +1,35 @@
-https://www.reddit.com/r/ChatGPT/comments/1fodq3r/chatgpt_allowed_me_to_sue_my_landlord_without/
+https://www.reddit.com/r/ChatGPT/comments/1h5sij9/update_chatgpt_allowed_me_to_sue_my_landlord
 @MonkeyIncidentOf93
-ChatGPT allowed me to sue my landlord without needing legal representation!
+UPDATE: ChatGPT allowed me to sue my landlord without needing legal representation - AND I WON!
 
-Yes, I know what many of your first thoughts will be - that this is risky, not a replacement for a lawyer, etc. But please, hear me out.
+A few months ago, I shared how I used ChatGPT to sue my landlord for illegally withholding part of my deposit, and leaving me and my partner to freeze over a winter with a broken window. The post gained a lot of attention and even inspired a TikTok with over 1 million views. Since then, a lot has happened, and I want to share the full story- including some details that were left out of recent media coverage.
 
-My former landlord fraudulently deducted over $600 from our deposit upon moveout. I wanted to fight for this back but had very little ammunition - lack of detailed pictures from before move in, etc. I knew it would be an uphill battle.
+But first, I never expected this to blow up so much! I'd like to thank everyone who boosted the visibility of my original post and helped this reach a wide audience. It got me in touch with interested journalists who wanted to cover my story, and I got a lot of good feedback from the community.
 
-I gave my lease agreement to chatgpt and asked it if there was anything I could use to help myself. It immediately identified that the landlord had violated a specific law that was passed in 2019 in my locality that prohibits charging more than one month's rent as a deposit. It cited the specific legal text and linked me to a source that confirmed it was true, and it showed me that the damages I'm entitled to are the entire deposit back plus up to 2x the deposit in punitive damages. Given that he has already admitted in writing that he broke the law and still refuses to give the deposit back, I have confidence that the judge will award me a favorable judgment. I only wanted the $600 back, but now I stand to gain $4k from this small claims lawsuit.
+I also want to shout out Sabrina Ramonov for featuring my story on this viral TikTok. Thank you Sabrina!
 
-It has also been extremely helpful it helping me understand court procedure, how to prepare and organize my case, and how to protect myself against a retaliatory and baseless $5k counterclaim the landlord has decided to file against me in response.
+For those who didn’t see my original post, here’s a quick summary: My landlord withheld approximately $1000 from my $2175 deposit (rent was $1450), with over $600 for highly questionable reasons. To make matters worse, the landlord had promised to fix a broken window in the apartment during the summer, before we moved in. He didn’t follow through until February- leaving me and my partner to endure freezing temperatures during the winter while we waited for repairs.
 
-In short - best $20 I've ever spent.
+Initially I was ready to let it go, but my landlord sent a very nasty email for our closeout, accused us of being disgusting, and it really upset me. I knew it would be quite difficult to refute all of his deductions, especially without great pictures of the before/after of the apartment. So, in a hail mary, I gave my lease to ChatGPT and asked it if it could find anything I could build a case against my landlord on.
 
-Edit - because people keep asking, this is what ChatGPT directed me to:
+ChatGPT identified a specific law passed in 2019 that prevented security deposits from exceeding one month's rent. I brought this to my landlord and asked for just the illegal portion of the deposit back ($725), but instead of taking accountability, the landlord refused to return the money. When I filed a case against him in small claims court, he attempted to intimidate me into silence by filing a retaliatory and baseless $5,000 counterclaim against me, threatening to financially ruin me if I did not drop my case against his admitted illegal behavior.
 
-https://www.nysenate.gov/legislation/laws/GOB/7-108
+ChatGPT helped me with every step of the way in the legal process, not just preparing my case in a powerful way, but also helping me prepare a bulletproof defense against the claim against me, which weighed on me heavily for months.
 
-"No deposit or advance shall exceed the amount of one month's rent,"
+After weeks of preparation and a tense court battle, I won. The judge dismissed the $5,000 counterclaim entirely and ruled in my favor, awarding me $1,180- a fraction of what I initially claimed, but a clear acknowledgment of the landlord’s wrongdoing.
 
-"Any person who violates the provisions of this subdivision shall be liable for actual damages, provided a person found to have willfully violated this subdivision shall be liable for punitive damages of up to twice the amount of the deposit or advance."
+[...]
 
-The initial hearing is tomorrow, but I believe it will be adjourned. I will update as soon as I can.
+Instead of taking accountability for breaking the law by charging an illegal deposit, [my landlord] refused to return the money and attempted to silence me with a baseless $5,000 counterclaim. [...] The court’s judgment was clear: [he] broke the law, and his attempts to retaliate against me failed. This was a total David and Goliath situation - I knew about the resources he had access to, and how difficult it would be to fight him in court. But ChatGPT empowered me to take justice into my own hands, and knowing my case was clear cut, I pressed forwards anyways.
 
-Edit: An adjournment was granted. Will post an update in October.
+What's more, [he] has refused to pay the judgment immediately, and has indicated the he will likely APPEAL this case's ruling, prolonging the time it takes to get my money back that he has been illegally holding onto for over two years. When I told him there was a news article coming out about this case, he threatened to SUE ME FOR DEFAMATION, and "entangle us legally for years". Thanks to New York's powerful laws against frivolous defamation suits, I believe I am in a safe position, and welcome him to try to continue to weaponize the law against me. If anything happens, I will be sure to share updates.
 
-Edit 2: Massive success in court. Will be posting an update soon. Have not gotten the judgment in the mail yet but it's looking very very good.
+This experience has taught me that tenants have more power than they often realize, but standing up for your rights takes courage and persistence. I’m sharing this story not out of malice, but because it’s important for others to see that justice is possible, even against powerful landlords, and that new technology is helping people like you and me to get the justice they deserve.
+
+I would love to see this conversation continued, about tenant rights, public accountability, and how technology can help level the playing field. This is an actual revolution, and the world is changing right before our eyes.
+
+One last thing I'd like to note. While ChatGPT was incredibly helpful in my case, it’s not a replacement for professional legal advice. Always fact-check the information you get and consult reliable sources or a lawyer when possible to ensure you’re not putting yourself in a legally compromising situation. Use tools like this responsibly and with due diligence.
 #date
-2024-09
+2024-12
 #tags
 law-and-bureaucracy, money-and-consumer, ChatGPT
