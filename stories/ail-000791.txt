@@ -1,0 +1,19 @@
+https://www.reddit.com/r/ClaudeAI/comments/1v85zi3/claude_helped_me_overturn_an_insurance_coverage
+@alleycatbiker
+Claude helped me overturn an insurance coverage denial
+
+This is not legal advice, etc. etc.
+
+I was sued by some dude who claims to be "previous owner" of my house and allegedly he made improvements to the house and because of that I owe him some money. The lawsuit itself is pretty frivolous and doesn't have a leg to stand, but the court accepted it.
+
+Luckily I knew about title insurance so I filed a claim with them immediately. They took their sweet time and ultimately denied coverage, saying the lawsuit doesn't question my property and ownership of the home.
+
+I used Claude as sort of a legal advisor in this whole thing. I created a "Project" and added all relevant information, document transcriptions and timelines to its memory. Claude drafted the plead I filed to the court. I made a point to it that I would manually verify every reference or citation, and every law and rule.
+
+In the meantime, as I was asking what my next steps could be, it suggested me request for a revision with the title insurance. It drafted the email with the arguments based on their policy and on new findings related to the lawsuit. I just got a letter from the insurer today saying they will cover this case and provide counsel and representation in this lawsuit.
+
+I'm SO relieved to not have to worry about representing myself (which was going to be my gameplan) or even have to hire an attorney out-of-pocket just to shoo away some scammer.
+#date
+2026-07
+#tags
+law-and-bureaucracy, Claude

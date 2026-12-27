@@ -1,0 +1,13 @@
+https://theprofessorisout.substack.com/p/i-am-very-concerned-that-ai-might
+@shannonchamberlain
+I am very concerned that AI might have saved my dad's life
+
+I want to say at the outset that I don’t want the following to be read as some kind of sweeping defense of the use of AI in medicine, although it might seem like that at times. I have mixed feelings about AI, which I regard as a thoroughly mixed bag that should be approached with caution. But in attempting to be honest about what the last three weeks of my life have been, I am forced to acknowledge that I think it is unlikely that my dad would still be alive—and thankfully mostly out of the delirium and at least on the road to better health again—without Anthropic’s Claude 4.6.
+
+[...]
+
+It was about then that I remembered that I’d started a conversation with Anthropic’s Claude model about a month ago about my dad’s slow recovery from the GI virus. I’d fed a list of his medications and symptoms into this conversation, along with some of his recent blood panel data. The AI had quickly identified that a drug he’d started taking for some lingering symptoms associated with his lymphoma was at a very high—almost inadvisably high—dose and might very well be causing his bone marrow to stop producing white and red blood cells, along with a host of other cells involved in immune function. Those numbers were low across the board, and nobody had thought to test them until he started complaining of poor energy and slow recovery from illness. All of this, despite the fact that this drug, methotrexate, was known to have severe bone marrow suppression properties. In consultation with his oncologist, he’d gone off methotrexate at the end of March. It turned out that it had originally been prescribed because of another medical mistake: a shorter course of phototherapy for his lymphoma skin rash than he needed, caused by some kind of office communication error.
+#date
+2026-05
+#tags
+health, Claude

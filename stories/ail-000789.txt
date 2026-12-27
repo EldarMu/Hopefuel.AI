@@ -1,0 +1,19 @@
+https://www.reddit.com/r/ChatGPT/comments/1vu4920/please_share_any_interesting_health_related/p4ylurz
+@anonymiscreant9
+In June, I had a UTI. ChatGPT kept telling me to go get it looked at, but I didn’t listen. That UTI became pyelonephritis (kidney infection). I finally went to urgent care and got myself an antibiotic and thought that would be the end of it. It wasn’t.
+
+5 days later, still feeling very sick, suddenly getting a fever of 102, and the urgent care turned me away when I went back. Next day, I started seeing tiny red spots on my hands and arms. ChatGPT said go immediately to the ER.
+
+I was fed up with the medical system because I’d already spent a bunch of money, lost time from work, and was turned away once already. I felt like crap and just wanted to go to sleep. But ChatGPT insisted. It said “go to the ER NOW. Those spots look like petechiae and you need a CBC because you may have a clotting issue!”
+
+I caved. I went to the ER. They rushed me back when they saw me. Unbeknownst to me at the time, those tiny red spots were all over my legs and feet. I didn’t see them because of my clothes. The doctors did exactly what ChatGPT said they would do. Gave me an immediate CBC and ran the results twice because they didn’t believe the first result could possibly be correct.
+
+I had basically no platelets. I was admitted and stayed there for a week while they put all my platelets back.
+
+This is called Drug Induced Immune Thrombocytopenia. The antibiotic I was given for that UTI/kidney infection — Bactrim — mistakenly triggered my immune system to destroy all the platelets in my blood. It took several days of aggressive treatment to stop my immune system’s assault on my platelets, and then to restore all the platelets I’d lost. I can never take Bactrim again.
+
+ChatGPT had an idea what was going on when it saw the red spots. I had been feeling sick for days and spiked a fever, and those weren’t enough evidence of a serious problem, but once ChatGPT saw the spots, it knew. And it insisted that I seek emergency medical care. I wouldn’t have gone otherwise. I would have gone to bed, and tried to go to work the next day. This condition was life-threatening. If I hadn’t listened to ChatGPT, I could have died.
+#date
+2026-08
+#tags
+health, ChatGPT

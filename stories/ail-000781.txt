@@ -1,0 +1,48 @@
+https://x.com/venelinkochev/status/2122010843726397441
+@venelinkochev
+I got overcharged €110 by a hotel in Paris, and Claude helped me get my money back 😅
+
+here's the story:
+
+on my return from Uneed Residency I spent one night at a hotel in Paris that I had booked in advance.
+
+at check-in, they authorized my card and took a deposit.
+
+at checkout, they released the deposit, but somehow I ended up being charged €110 more than my booking confirmation.
+
+I noticed it after landing back in Bulgaria.
+
+the next day, I emailed the hotel asking them to explain the extra charge and send me a full receipt.
+
+they replied with an invoice for just €8 in city tax.
+
+I followed up twice, but they stopped responding.
+
+at this point, I was considering filing a chargeback, but I really didn't want to go that route.
+
+so I asked Claude what I could do.
+
+luckily, the hotel was part of a large hotel chain.
+
+Claude found the chain's customer care email and helped me draft a complaint with all the evidence:
+
+- booking confirmation
+- card statements
+- receipts
+- previous email conversations
+
+I sent it.
+
+the next day, customer care replied saying they had forwarded my complaint to the hotel and were investigating.
+
+2 days later, I got another email.
+
+they admitted the mistake and apologized.
+
+I got €110 refund in my account :-)
+
+the funny thing is, I probably could have figured this out myself, but Claude saved me a lot of time and frustration
+#date
+2026-11
+#tags
+money-and-consumer, Claude
