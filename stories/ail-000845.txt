@@ -1,0 +1,37 @@
+https://www.reddit.com/r/ChatGPT/comments/1yt3zsj/i_used_chatgpt_to_help_me_quit_drinking
+@MagnetHype
+I used ChatGPT to help me quit drinking.
+
+*pictured is my YNAB spending on alcohol. July is low because I started tracking my expenses in late July, so the data for the month is incomplete.
+
+First, let me preface this by saying that it appears something may have unfortunately changed for the worse in regards to this. About a month ago, around the time when I had finally reached zero drinks during the weekday I recognized that my weekend taper had been too aggressive (I'll get into why that matters here in a second). I asked chatGPT to revise the schedule based on the original goal (again, I'll get into that in a second), and it flat out refused to offer a schedule above anything other than zero drinks a day.
+
+It's important to point out that this worked for me, at the exact time I did it, in the exact circumstances I did it in. I am not an addiction counselor, and you are not me. What works for me, might not work for you.
+
+So, what did I do?
+
+It really boils down to two things.
+
+The first thing I did is set up my hermes agent running 5.0 to Basically just track how much I am drinking. Going in to this I honestly had no idea. I knew I was drinking a lot, I knew I was buying an 18 pack of beer basically every day, but exactly how much I was drinking, and on what day, I had no idea. This established a baseline.
+
+I also set up hermes to ask me to log my drinks at about the time I would be going to bed, and to start basically pushing me a little harder if I didn't respond. This way, it wasn't just like "Oh, I'll log my drinks tomorrow."
+
+I didn't want my hermes to be just another notification on my phone, I needed it to actively try to remind me that this was important for me.
+
+After I had established the baseline for what I had been drinking, I asked chat to devise a taper schedule with one clear goal in mind. That goal was to reduce my drinking while minimizing the amount of cravings for alcohol. My reasoning was that cravings increase my chance of going over the limit, and going over the limit increased my chances of evaluating the taper as a failure and abandoning it. Slow is accurate, and accurate is fast.
+
+When I was having cravings, being able to turn to chatGPT to evaluate was nothing short of a god send. There was a point in time when it pointed out something obvious about me that I had never realized before.
+
+It pointed out that the main reason I struggle to stop drinking is because at some point my mind had equated drink time to free time. Internally I was evaluating my free time as the time I have left to drink. Basically my brain had decided that when I come home from a hard days at work, I wasn't actually resting until I had a beer in my hand.
+
+I know that to most people it's probably obvious that when you get home and spread out on the couch that you are relaxing, but I had been drinking for so long that my brain basically forgot that. I was only really relaxed when I was drinking beer, and everything else, family, friends, tv, video games, etc...
+
+Well, they were just wasting time that I could have spent drinking beer. Consciously recognizing that I've been thinking about things in this way for years, meant that I could finally start thinking about them differently.
+
+I will tell you this, I have had cravings. I have had hard days. I have broken the taper schedule. I don't want anyone to walk away from this thinking chatGPT solved all my problems, because it didn't.
+
+But, for what I asked chat to do, it has been extremely effective in ways that none of my other attempts to slow down, or stop my drinking have been.
+#date
+2026-12
+#tags
+mental-health, health, ChatGPT

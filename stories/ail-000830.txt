@@ -1,0 +1,13 @@
+https://x.com/alexnederlof/status/2135985805487140892
+@alexnederlof
+This week Muse found a gap in my insurance coverage. It proposed a better, cheaper alternative. Then it actually arranged it, including all the paperwork. And it coordinated with my wife's Muse agent (using Muse network) to make sure she was covered too.
+
+Most people never really used Claude or Codex as more than "a better Google". Proactive agents are something else. It feels like we're entering a new era of AI products that will be broadly adopted.
+
+It also makes me wonder about all consumer software. If our agents become the only customers, how will companies optimize for them? And how will the ad model work?
+
+This is going to be a huge change.
+#date
+2026-12
+#tags
+money-and-consumer, family-and-relationships, Muse

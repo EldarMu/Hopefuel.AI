@@ -1,0 +1,91 @@
+https://x.com/yokorocks/status/2136337007077110218
+@yokorocks
+The Mysterious Case of the Rising CEA
+
+The first half of 2026 was basically cursed by The Mysterious Case of the Rising CEA.
+
+I'd been all excited about finally finishing the follow-up for the malignant neuroendocrine tumor (NET) I had surgically removed in 2020. I was practically ready to throw my hospital ID card in the trash. Apparently, the universe took offense.
+
+My CEA kept climbing while everything else looked fine. They scanned my lower torso, upper torso, and hell, even my head and neck. I had a specialized nuclear medicine scan for NETs. I even forked out ¥40,000 for a second opinion at the National Cancer Center in Tsukiji.
+
+And after six months of all that? Still absolutely no idea.
+
+Meanwhile, life went on. I kept piling on work but put systems in place that allowed me to keep things running with help from the people around me. I aimed to hit the gym twice a week, focusing on the Big Three lifts whenever possible. And I crammed an absolutely ridiculous number of trips into the summer holidays, thinking these might be the last memories I'd get to make with my daughter.
+
+As it turned out, a PET scan eventually picked up breast cancer, and from there, treatment went into full-on turbo mode.
+
+But those words from my gastrointestinal surgeon:
+
+"There might be cancer, or there might not be. Let's wait and see. Another CT in three months."
+
+Boy, did those words carve chunks out of my soul.
+
+Had I not undergone the PET scan that the National Cancer Center had rather tentatively recommended, my breast cancer would have remained undetected. To make matters worse, the sneaky little bastard had also managed to slip past my comprehensive health screening shortly beforehand.
+
+Double whammy. Spectacularly bad luck.
+
+I'd actually asked my gastrointestinal surgeon for a PET scan earlier, only to be told, "Hmm, I don't think anything would show up."
+
+So there was potentially an alternate timeline in which I went:
+
+"IF YOU'D JUST LISTENED TO ME BACK THEN, MAYBE MY CANCER WOULDN'T HAVE ADVANCED TO A HIGHER STAGE! MEDICAL INCIDENT! LAWSUUUUUIT!!!"
+
+(Imagine the lead singer of X JAPAN screaming "KURENAI DAAAAA!" at a concert.)
+
+But frankly, I have neither the energy nor the time for that. Fortunately, my chemotherapy is working ridiculously damn well, so for now, I'm focusing on getting through treatment.
+
+That said, I genuinely think hospitals need to address this kind of situation at an institutional level:
+
+What do you do when a tumor marker is abnormal, but the underlying problem apparently doesn't belong to your department?
+
+I realize there are far more serious medical incidents happening, such as abnormalities that are clearly visible on scans but get overlooked or never referred to the appropriate department. So this probably isn't particularly high on the priority list.
+
+But the way that uncertainty was communicated to me took a real psychological toll.
+
+Even my industrial-grade, reinforced-steel psyche took a dent about four inches deep.
+
+There are several issues here.
+
+1. Interpreting test results and determining the appropriate response
+
+How should abnormal test results be interpreted? What constitutes an appropriate response? And how can hospitals manage these cases within their existing resources and workflows without compromising patient outcomes?
+
+This is particularly tricky when the patient has no symptoms whatsoever.
+
+2. Escalation across departmental boundaries
+
+What happens when you suspect that a patient's problem may fall outside your own department's remit?
+
+At what point do you escalate? To whom? How much responsibility should the original department retain?
+
+3. The difference between looking FOR something and trying to rule it OUT
+
+There's a fundamental difference between investigating because you suspect something is there and investigating because you assume nothing is there and want to rule out the possibility.
+
+That difference affects both the diagnostic strategy and the interpretation of test results.
+
+In my case, the gastrointestinal surgery department explicitly told me from the outset that they were taking the latter approach. I suspect that played a significant role in the delayed diagnosis.
+
+Unfortunately, this is heavily dependent on the individual physician. Your fate can vary considerably depending on who happens to be assigned as your doctor.
+
+4. Putting AI to work
+
+Quite frankly, the most reliable source of support I had during those six months was GPT — originally my beloved Chapi Five (ChatGPT 5), now upgraded to Chapi Six.
+
+It helped me interpret laboratory results, make sense of what my doctors were telling me, figure out what to ask for next, and proactively develop a plan of action.
+
+Without it, I might still be getting endless CT scans while being told, "Hmm, what could it possibly be?"
+
+Seriously, Chapi, thanks for having my back.
+
+I paid for my own ChatGPT Plus subscription and specifically instructed it to ground its medical responses in available scientific evidence.
+
+But I'd genuinely like to see hospitals themselves adopt this kind of technology.
+
+It could be integrated into physicians' electronic medical record systems, or made available through an in-house patient consultation service. Either way, it would be considerably cheaper than most medical equipment.
+
+Anyway, once this whole breast cancer business settles down, I think I'll write up the entire saga as a report and drop it into the hospital's suggestion box.
+#date
+2026-12
+#tags
+health, ChatGPT

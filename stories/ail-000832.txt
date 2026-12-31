@@ -1,0 +1,15 @@
+https://x.com/carrtmannn/status/2135925351889146054
+@carrtmannn
+Last week my washing machine was throwing an error. I took a pic and put it into Gemini. It looked up the error code for me, determined the model washer, and diagnosed the problem with a few solutions.
+
+We walked through the solutions, with me clarifying sometimes by taking pictures and asking it if I understood correctly.
+
+The error was related to draining. First, we pulled the hose out a little. Next, we checked the filter in the machine. Not going to lie I've never looked in the filter—i didn't know how to access it or where it was.
+
+That ended up being the problem. Somehow a piece of plastic from someone's pocket got into the filter and clogged it.
+
+Idk if I would have figured that out in my own. Certainly not that fast and with the same level of confidence. People that aren't using AI at all either lack imagination or they're being stubborn.
+#date
+2026-12
+#tags
+daily-life, Gemini
