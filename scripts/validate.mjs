@@ -81,9 +81,13 @@ function parse(file, raw) {
 const names = (await readdir(STORY_DIR)).filter((name) => !name.startsWith(".")).sort();
 if (names.length === 0) throw new Error("stories/ is empty");
 
+const STORY_FILENAME_RE = /^ail-\d{6}\.txt$/;
+
 const records = [];
 for (const name of names) {
-  if (!name.endsWith(".txt")) fail(name, "stories/ may contain only .txt files");
+  if (!STORY_FILENAME_RE.test(name)) {
+    fail(name, "story filenames must match ail-NNNNNN.txt (e.g. ail-000001.txt)");
+  }
   records.push(parse(name, await readFile(join(STORY_DIR, name), "utf8")));
 }
 

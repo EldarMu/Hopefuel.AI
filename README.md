@@ -15,7 +15,7 @@ Passing automated checks only means a proposal is correctly formatted; it does n
 
 1. Fork this repository.
 2. Copy `template/story.txt` into `stories/`.
-3. Give it a descriptive filename such as `lost-cat-found-with-gemini.txt`.
+3. Name it with the next sequential immutable ID matching `ail-NNNNNN.txt` (check the highest existing number in `stories/`, e.g. `ail-000852.txt`). If two pull requests choose the same next ID, the maintainer will bump the number at merge.
 4. Replace the template fields and preserve the source post exactly.
 5. Open a pull request containing one new story.
 

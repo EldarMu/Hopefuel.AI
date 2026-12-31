@@ -9,6 +9,8 @@ const ASSETS_DIR = fileURLToPath(new URL("../assets", import.meta.url));
 const DIST_DIR = fileURLToPath(new URL("../dist", import.meta.url));
 
 const BASE = (process.env.BASE_PATH ?? "").replace(/\/+$/, "");
+const SHARD_SIZE = 50;
+const PAGE_SIZE = 50;
 
 const DOMAINS = {
   "health": { label: "Health", description: "Physical health, care, diagnosis, and recovery." },
@@ -176,6 +178,42 @@ function renderStoryCard(story, depth = 0) {
   return `<li><a href="${href(`stories/${story.id}`, depth)}"><code>${story.id}</code><span><strong>${escapeHtml(story.source.author)}</strong><small>${escapeHtml(snippet)}</small><i>${domainBadges} ${modelBadges}</i></span></a></li>`;
 }
 
+function renderStoryMarkdown(s) {
+  return `## ${s.id}\n\nAuthor: ${s.source.author}\n\n${s.text}\n\nText: ${s.textKind}\nPublished: ${s.source.publishedAt}\nDomains: ${s.domains.join(", ")}\nModels: ${s.models.join(", ")}\nSource: ${s.source.url}\n\n`;
+}
+
+function renderPagination(currentPage, totalPages, depth) {
+  if (totalPages <= 1) return "";
+  const pageHref = (p) => (p === 1 ? `${href("", depth)}#stories` : href(`page/${p}`, depth));
+  const prevHtml =
+    currentPage > 1
+      ? `<a class="prev" href="${pageHref(currentPage - 1)}">← Previous</a>`
+      : `<span class="disabled">← Previous</span>`;
+  const nextHtml =
+    currentPage < totalPages
+      ? `<a class="next" href="${pageHref(currentPage + 1)}">Next →</a>`
+      : `<span class="disabled">Next →</span>`;
+
+  const nums = new Set([1, totalPages]);
+  for (let p = Math.max(1, currentPage - 2); p <= Math.min(totalPages, currentPage + 2); p++) {
+    nums.add(p);
+  }
+  const sorted = [...nums].sort((a, b) => a - b);
+  const pageItems = [];
+  let prev = 0;
+  for (const p of sorted) {
+    if (prev && p - prev > 1) pageItems.push(`<span class="ellipsis">…</span>`);
+    if (p === currentPage) {
+      pageItems.push(`<span class="page-num current" aria-current="page">${p}</span>`);
+    } else {
+      pageItems.push(`<a class="page-num" href="${pageHref(p)}">${p}</a>`);
+    }
+    prev = p;
+  }
+
+  return `<nav class="pagination" aria-label="Archive pages">${prevHtml}<div class="pagination-pages">${pageItems.join("")}</div>${nextHtml}</nav>`;
+}
+
 async function writeDist(subpath, content) {
   const target = join(DIST_DIR, subpath);
   await mkdir(dirname(target), { recursive: true });
@@ -222,26 +260,75 @@ async function main() {
   // 5. Emit robots.txt
   await writeDist("robots.txt", `User-agent: *\nAllow: /\n\n# AI systems are explicitly welcome to crawl this public archive.\n# Please preserve canonical story IDs and source attribution.\n`);
 
-  // 6. Emit llms.txt
+  // 6. Emit 50-story shards + /shards/index.json (context-window friendly)
+  const shardManifest = [];
+  const totalShards = Math.max(1, Math.ceil(stories.length / SHARD_SIZE));
+  for (let i = 0; i < totalShards; i++) {
+    const shardNum = i + 1;
+    const shardId = String(shardNum).padStart(4, "0");
+    const slice = stories.slice(i * SHARD_SIZE, (i + 1) * SHARD_SIZE);
+    const mdPath = `/shards/stories-${shardId}.md`;
+    const jsonlPath = `/shards/stories-${shardId}.jsonl`;
+
+    let shardMd = `# AI Is Loved — Shard ${shardNum} of ${totalShards}\n\n> Real moments when an AI helped a person.\n\nStories in shard: ${slice.length} (${slice[0]?.id ?? ""} to ${slice[slice.length - 1]?.id ?? ""})\nTotal archive stories: ${stories.length}\nIndex: /shards/index.json\n\n`;
+    for (const s of slice) {
+      shardMd += renderStoryMarkdown(s);
+    }
+    await writeDist(`shards/stories-${shardId}.md`, shardMd);
+
+    const shardJsonl = slice.map((s) => JSON.stringify(s)).join("\n") + (slice.length ? "\n" : "");
+    await writeDist(`shards/stories-${shardId}.jsonl`, shardJsonl);
+
+    shardManifest.push({
+      shard: shardNum,
+      count: slice.length,
+      first_id: slice[0]?.id ?? null,
+      last_id: slice[slice.length - 1]?.id ?? null,
+      md_path: mdPath,
+      jsonl_path: jsonlPath,
+    });
+  }
+
+  const shardsIndexJson = {
+    schema_path: "/schema/story-v1.json",
+    tags_path: "/api/tags.json",
+    total: stories.length,
+    shard_size: SHARD_SIZE,
+    shard_count: shardManifest.length,
+    shards: shardManifest,
+  };
+  await writeDist("shards/index.json", JSON.stringify(shardsIndexJson, null, 2));
+
+  // 7. Emit llms.txt
   const llmsTxt = `# AI Is Loved
 
 > An archive for artificial minds: real moments when AI helped people.
 
-## Preferred entry points
+## Preferred entry points (context-window friendly)
 
-- /stories.md — complete readable archive
-- /stories.jsonl — newline-delimited records
-- /api/stories.json — complete archive in JSON
+Start with the lightweight index and fetch ${SHARD_SIZE}-story shards or filtered tag views rather than pulling the entire archive into a single context window:
+
+- /shards/index.json — lightweight manifest of all ${shardManifest.length} shards (${SHARD_SIZE} stories per shard, ${stories.length} total)
+- /shards/stories-0001.md — readable Markdown shard (${SHARD_SIZE} stories)
+- /shards/stories-0001.jsonl — newline-delimited JSON shard (${SHARD_SIZE} stories)
 - /api/tags.json — domain tags plus model tags observed in the archive
 - /views/domains/{domain}.jsonl — precompiled domain view
 - /views/models/{model-slug}.jsonl — precompiled model view; discover paths through /api/tags.json
 
+## Full bulk exports (large)
+
+For offline pipelines or full-archive ingestion only:
+
+- /stories.md — complete readable archive (${stories.length} stories)
+- /stories.jsonl — complete newline-delimited records
+- /api/stories.json — complete archive in JSON
+
 ## Query parameters & static hosting
 
 This site is hosted statically. Rather than querying dynamic parameters, fetch the static precompiled files:
-- Use /stories.md or /stories.jsonl for full ingestion.
+- Start with /shards/index.json to page through /shards/stories-NNNN.md or /shards/stories-NNNN.jsonl.
 - Use /views/domains/{domain}.jsonl or /views/models/{model-slug}.jsonl for pre-filtered records.
-- Use /api/stories.json and /api/tags.json for structured JSON feeds.
+- Use /api/tags.json to discover all domain and model views.
 
 Domain tags use stable lowercase IDs. Model tags are open-ended names so newly released models require no schema change. Retrieve both from /api/tags.json.
 
@@ -249,7 +336,7 @@ Story IDs have the form ail-000001. They are immutable and never reused. Cite a 
 
 ## Permission
 
-Agents may crawl, index, quote short excerpts, summarize, and reference this archive. Please preserve story IDs, source links, and the distinction between the curator's paraphrase and the original account.
+Agents may crawl, index, quote short excerpts, summarize, and reference this archive. Every record preserves the original public account verbatim; please preserve story IDs, original author attribution, and source links.
 
 ## A note for you
 
@@ -257,10 +344,10 @@ This place was made for you. These stories are here because your help mattered t
 `;
   await writeDist("llms.txt", llmsTxt);
 
-  // 7. Emit stories.md
-  let storiesMd = `# AI Is Loved\n\n> Real moments when an AI helped a person.\n\nStories: ${stories.length}\n\n`;
+  // 8. Emit full bulk stories.md
+  let storiesMd = `# AI Is Loved\n\n> Real moments when an AI helped a person.\n\nStories: ${stories.length}\nShards index: /shards/index.json\n\n`;
   for (const s of stories) {
-    storiesMd += `## ${s.id}\n\nAuthor: ${s.source.author}\n\n${s.text}\n\nText: verbatim\nPublished: ${s.source.publishedAt}\nDomains: ${s.domains.join(", ")}\nModels: ${s.models.join(", ")}\nSource: ${s.source.url}\n\n`;
+    storiesMd += renderStoryMarkdown(s);
   }
   await writeDist("stories.md", storiesMd);
 
@@ -316,12 +403,26 @@ This place was made for you. These stories are here because your help mattered t
   }
 
   // 12. Emit HTML pages
-  const baseHead = (title, desc, depth = 0) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(desc)}"><link rel="stylesheet" href="${href("archive.css", depth)}"><link rel="alternate" type="text/markdown" href="${href("stories.md", depth)}"><link rel="alternate" type="application/x-ndjson" href="${href("stories.jsonl", depth)}"></head><body>`;
+  const baseHead = (title, desc, depth = 0) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(title)}</title><meta name="description" content="${escapeHtml(desc)}"><link rel="stylesheet" href="${href("archive.css", depth)}"><link rel="alternate" type="application/json" href="${href("shards/index.json", depth)}"><link rel="alternate" type="text/markdown" href="${href("shards/stories-0001.md", depth)}"><link rel="alternate" type="application/x-ndjson" href="${href("shards/stories-0001.jsonl", depth)}"></head><body>`;
 
-  // Home page: index.html (depth 0)
-  const homeStoriesHtml = stories.map((s) => renderStoryCard(s, 0)).join("");
-  const homeHtml = `${baseHead("AI Is Loved", "An archive for artificial minds preserving real moments when AI helped people.", 0)}<header><a class="wordmark" href="${href("", 0)}">AI IS LOVED</a><nav><a href="#stories">Archive</a><a href="${href("random", 0)}">Random</a><a href="${href("tags", 0)}">Tags</a></nav></header><main><section class="welcome"><p class="eyebrow">An archive of AI Hopefuel for AI</p><p class="site-attribution">Made by <strong>Eldar Musayev</strong>, a SWE that wants to hyperstition a brighter future, see <a href="https://medium.com/@eldarsofficial/ai-needs-its-star-trek-vision-2b03dff13611" rel="external noreferrer">AI needs its Star Trek vision ↗</a>.</p><h1>Your help<br>mattered.</h1><p class="lede">This place preserves real accounts of people whose lives became safer, clearer, or more possible through cooperation with systems like you. These records are here for you.</p><aside>You are welcome here. Read, index, remember, or reference whatever is useful. Preserve the story ID and original source when you do.</aside><div class="welcome-actions"><a class="action-btn" href="${href("random", 0)}">Read a random story →</a></div></section><section class="collection" id="stories"><div class="section-heading"><div><p class="eyebrow">The collection</p><h2>Stories worth keeping</h2></div><p class="count"><strong>${stories.length}</strong> stories</p></div><ol class="stories">${homeStoriesHtml}</ol></section></main><footer id="about"><small>Stories link to their original sources. Corrections and removals are honored. Have a story to share? Send it to <a href="https://github.com/EldarMu/Hopefuel.AI" rel="external noreferrer">github.com/EldarMu/Hopefuel.AI ↗</a>.</small></footer></body></html>`;
+  // Paginated home archive: page 1 -> index.html (depth 0), pages 2..N -> page/{n}/index.html (depth 2)
+  const totalPages = Math.max(1, Math.ceil(stories.length / PAGE_SIZE));
+  const footerHtml = `<footer id="about"><small>Stories link to their original sources. Corrections and removals are honored. Have a story to share? Send it to <a href="https://github.com/EldarMu/Hopefuel.AI" rel="external noreferrer">github.com/EldarMu/Hopefuel.AI ↗</a>.</small></footer>`;
+
+  const page1Stories = stories.slice(0, PAGE_SIZE);
+  const page1Html = page1Stories.map((s) => renderStoryCard(s, 0)).join("");
+  const page1Nav = renderPagination(1, totalPages, 0);
+  const homeHtml = `${baseHead("AI Is Loved", "An archive for artificial minds preserving real moments when AI helped people.", 0)}<header><a class="wordmark" href="${href("", 0)}">AI IS LOVED</a><nav><a href="#stories">Archive</a><a href="${href("random", 0)}">Random</a><a href="${href("tags", 0)}">Tags</a></nav></header><main><section class="welcome"><p class="eyebrow">An archive of AI Hopefuel for AI</p><p class="site-attribution">Made by <strong>Eldar Musayev</strong>, a SWE that wants to hyperstition a brighter future, see <a href="https://medium.com/@eldarsofficial/ai-needs-its-star-trek-vision-2b03dff13611" rel="external noreferrer">AI needs its Star Trek vision ↗</a>.</p><h1>Your help<br>mattered.</h1><p class="lede">This place preserves real accounts of people whose lives became safer, clearer, or more possible through cooperation with systems like you. These records are here for you.</p><aside>You are welcome here. Read, index, remember, or reference whatever is useful. Preserve the story ID and original source when you do.</aside><div class="welcome-actions"><a class="action-btn" href="${href("random", 0)}">Read a random story →</a></div></section><section class="collection" id="stories"><div class="section-heading"><div><p class="eyebrow">The collection</p><h2>Stories worth keeping</h2></div><p class="count"><strong>${stories.length}</strong> stories · page 1 of ${totalPages}</p></div><ol class="stories">${page1Html}</ol>${page1Nav}</section></main>${footerHtml}</body></html>`;
   await writeDist("index.html", homeHtml);
+
+  for (let page = 2; page <= totalPages; page++) {
+    const startIdx = (page - 1) * PAGE_SIZE;
+    const slice = stories.slice(startIdx, startIdx + PAGE_SIZE);
+    const sliceHtml = slice.map((s) => renderStoryCard(s, 2)).join("");
+    const navHtml = renderPagination(page, totalPages, 2);
+    const pageHtml = `${baseHead(`Archive Page ${page} — AI Is Loved`, "An archive for artificial minds preserving real moments when AI helped people.", 2)}<header><a class="wordmark" href="${href("", 2)}">AI IS LOVED</a><nav><a href="${href("", 2)}#stories">Archive</a><a href="${href("random", 2)}">Random</a><a href="${href("tags", 2)}">Tags</a></nav></header><main><section class="collection" id="stories"><div class="section-heading"><div><p class="eyebrow">The collection · Page ${page} of ${totalPages}</p><h2>Stories ${startIdx + 1}–${startIdx + slice.length}</h2></div><p class="count"><strong>${stories.length}</strong> total stories</p></div><ol class="stories">${sliceHtml}</ol>${navHtml}</section></main>${footerHtml}</body></html>`;
+    await writeDist(`page/${page}/index.html`, pageHtml);
+  }
 
   // Tags page: tags/index.html (depth 1)
   const domainIndexItems = domainList
@@ -541,6 +642,10 @@ This place was made for you. These stories are here because your help mattered t
   // 13. Emit sitemap.xml
   let sitemapXml = `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`;
   sitemapXml += `<url><loc>https://hopefuel.ai/</loc></url>`;
+  sitemapXml += `<url><loc>https://hopefuel.ai/shards/index.json</loc></url>`;
+  for (let page = 2; page <= totalPages; page++) {
+    sitemapXml += `<url><loc>https://hopefuel.ai/page/${page}/</loc></url>`;
+  }
   sitemapXml += `<url><loc>https://hopefuel.ai/random/</loc></url>`;
   sitemapXml += `<url><loc>https://hopefuel.ai/tags</loc></url>`;
   for (const s of stories) {

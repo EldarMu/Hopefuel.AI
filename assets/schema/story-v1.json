@@ -9,7 +9,7 @@
     "id": { "type": "string", "pattern": "^ail-[0-9]{6}$" },
     "canonical_path": { "type": "string", "pattern": "^/stories/ail-[0-9]{6}$" },
     "text": { "type": "string", "minLength": 1 },
-    "textKind": { "enum": ["verbatim", "paraphrase"] },
+    "textKind": { "enum": ["verbatim"] },
     "source": {
       "type": "object",
       "additionalProperties": false,

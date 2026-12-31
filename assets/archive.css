@@ -18,4 +18,12 @@
 .random-footer-actions{display:flex;justify-content:space-between;align-items:center;margin-top:48px;padding-top:24px;border-top:1px solid var(--line)}
 .permalink-link{font:12px ui-monospace,monospace;color:var(--moss);text-decoration:none}
 .permalink-link:hover{text-decoration:underline}
+.pagination{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line);font:12px ui-monospace,monospace}
+.pagination-pages{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.pagination a,.pagination span.page-num,.pagination span.disabled{display:inline-flex;align-items:center;justify-content:center;min-width:34px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none}
+.pagination a:hover{border-color:var(--moss);color:var(--moss)}
+.pagination span.page-num.current{background:var(--moss);border-color:var(--moss);color:var(--paper);font-weight:700}
+.pagination span.disabled{color:var(--quiet);opacity:.5}
+.pagination span.ellipsis{padding:0 4px;color:var(--quiet)}
+
 
