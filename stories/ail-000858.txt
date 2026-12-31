@@ -1,0 +1,9 @@
+https://news.ycombinator.com/item?id=50989281
+@tclancy
+I had two runs of absurdly high electrical bills in the past year or so. The first one it helped me sort out it was the well pump cycling far too much and walked me through replacing the pressure switch (I could have figured out the actual swap out with YouTube but it was helpful for my specific situation where the switch was mounted in an uncommon way).
+
+The second, I’m not clear how I would have done it other than pure thought/ luck. Because of the well issue, I bought a Ting voltage meter so I could build an alert on high power usage before I found out in a month (our smart meters are smart for the utility, not us). While the Ting is damned near feature free (is the power on? does the power look like a fire danger?), it does include a real-time API. Using that and some patience, Claude was able to identify the well pump coming on. Which revealed the well pump was the source of the power issue again, but the well was working as expected. So something was drawing water. After eliminating the obvious (food coloring in the toilet tanks, shutting off hose bibs) that led to the non-obvious and our goddamn replacement ice maker being a problem again.
+#date
+2026-12
+#tags
+money-and-consumer, daily-life, Claude

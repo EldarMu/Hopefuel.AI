@@ -1,0 +1,11 @@
+https://x.com/lloydhightower/status/2135090941979734215
+@lloydhightower
+Gemini Agent legitimately just saved me from an actual travel nightmare
+
+I booked a flight for Jan 29th instead of Dec 29th, creating not only an overlapping conflict with a future flight on the 29th but also leaving me flightless on Dec 29th.
+
+Gemini flagged the conflict and caught the date mix up with the free 24-hour cancellation still active. Should have double checked the date, but so thankful this was caught 😅
+#date
+2026-12
+#tags
+money-and-consumer, daily-life, Gemini

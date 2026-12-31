@@ -1,0 +1,29 @@
+https://x.com/DrBull01/status/2134979746970878298
+@DrBull01
+Claude Helped me to get a 10,500₹ refund from  a IndiGo flight cancelled  in 2020.
+
+I have been using Claude for many odd tasks for the last couple of months: debugging a gaming console, withdrawing PF, getting a refund for cancelled flights.
+
+I had booked a SpiceJet flight some time back. The flight was delayed 6+ hrs and we were offered a full refund. But, EaseMyTrip deducted ~₹4,000. I handed the receipts to Claude and set a goal for it to get the refund.
+
+It kept following up with EaseMyTrip until we got a full refund, in 3 tranches.
+
+Seeing how easy it was for Claude to get the amount recovered, I wanted to test its limits.
+
+I pointed it to a flight that was cancelled during March 2020 at the start of COVID-19. I couldn't even find the relevant emails: booking, refund claims etc. Just described the situation to Claude.
+
+It found the emails and the claim follow ups I had done. ₹10,500, stuck for almost 7 years.
+
+It went on for almost 2 months warning both MakeMyTrip and IndiGo that if the refund wasn't processed in time, it would escalate to the next level.
+
+It had me create accounts on National Consumer Helpline and AirSewa and I saw instant action from the IndiGo team after the NCH grievance.
+
+After 3-4 automated replies, the first human reply appeared, politely asking me to wait. A few days later they approved it. I didn't read a single email or the support tickets it had filed.
+
+It is both magical and scary to see AI solving these real world problems.
+
+Have you experienced something similar?
+#date
+2026-12
+#tags
+money-and-consumer, law-and-bureaucracy, Claude

@@ -1,0 +1,21 @@
+https://x.com/scottew/status/2135022630063219116
+@scottew
+Quick AI story: My 16 yo daughter took several dozen pictures with her friend's digital camera recently, but gave the camera back before she got the pictures.
+
+On Friday she got the SD card back to get the pictures off, but none of her pictures were on the card—only her friend's few recent pics. Huge bummer.
+
+My daughter has never used Claude Code before, despite using the chat side often enough. So we sat down at the computer and flipped to Claude Code. She clicked the mic button and dictated her story, asking Claude for help.
+
+Claude found the SD card, copied an image of its contents over to the laptop, built a tool to recover the pictures, and found the photos.
+
+She was thrilled, but Claude said that around half of the photos were corrupted. I told her about the weird magic of asking Claude to try harder, so she asked it to try to recover all of the photos fully.
+
+Claude dutifully returned to the work to try harder, and after 20 minutes or so announced that it had fully recovered all photos along with a video that had also been lost. Success!
+
+So what did my kid build with Claude Code exactly? As far as she's concerned, nothing. Behind the scenes Claude was coding up new tools and using existing ones to get a job done for her.
+
+PS while she was waiting for Claude's recovery work to finish, she spun up another thread and asked it to help her build an iPhone widget that serves up an old poem every day, pulling from poems available in the public domain. She's been getting into poetry a bit lately. So she did build something after all.
+#date
+2026-12
+#tags
+family-and-relationships, technology, Claude Code
