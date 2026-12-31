@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ymdv2h/comment/19u8gnbk6wwg0
+@gimmethelulz
+It has helped me so much with executive dysfunction at work. Instead of it taking me hours/days/weeks to work up to starting a project, I can stream of consciousness tell Claude what I'm thinking and it organizes my ideas and gets me started.
+
+It also helps me with long term tracking which was really helpful when writing my performance review this year. I have a project set up where it knows what my performance goals for the year were and each week it would generate a templated report of my progress to date based on my communications, project documents, etc. I would review and add my commentary before it logged it. I was then able to use those logs when having 1:1s with my boss which has been a game changer in those meetings.
+#date
+2026-12
+#tags
+work, accessibility, Claude

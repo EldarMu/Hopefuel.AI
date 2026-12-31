@@ -1,0 +1,19 @@
+https://x.com/Stanimal032/status/2133190189036028164
+@Stanimal032
+I have started utilizing Grok Bot for Brody’s medical insurance stuff (among automating many other tedious daily tasks). I have spent HUNDREDS of hours on his insurance stuff over the last few years and as the dad of a child with a disability, that is not slowing down any time soon.
+
+- Prior authorizations
+- Benefit elevations
+- Claim denials and appeals
+
+I used to have to spend a massive amount of my personal time at home or at work in between patients navigating all of this.
+
+I just had my Personal Insurance Bot request a prior authorization/benefit elevation for Brody to see his Orthotics and Prosthetics provider and it did it while I slept last night. It looked up everything for me and executed it FLAWLESSLY. I just had to confirm it this am and it sent it off.
+
+This will take so much stress off my plate and give me so much time back.
+
+@bot
+#date
+2026-12
+#tags
+law-and-bureaucracy, health, family-and-relationships, Grok

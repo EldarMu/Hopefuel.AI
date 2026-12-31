@@ -1,0 +1,13 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u6snsjm51k4
+@richardtallent
+My daughter came home with a math quiz where she made a poor grade.
+
+I took a photo of the quiz and asked Claude to come up with a worksheet of similar problems focusing on the concepts where she made mistakes.
+
+It created a pdf, I printed it from my phone and my daughter worked it while I watched. Afterward, another photo, and I asked Claude to grade and then lead her through the ones she missed this time without giving away the answer.
+
+She did good on her test today!
+#date
+2026-12
+#tags
+education, family-and-relationships, Claude

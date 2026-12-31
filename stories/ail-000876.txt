@@ -1,0 +1,7 @@
+https://x.com/millhist/status/2133095981017342178
+@millhist
+I’m visually impaired and use ChatGPT’s image processing to make printed media, including manga and comics, accessible. It transcribes dialogue in full while also describing actions, expressions and other visual details. Unlike competing AI services I’ve tested, ChatGPT can batch-process the material, creating a separate OCR file for every ten pages without me constantly having to prompt it to continue. That makes it considerably more practical as an accessibility tool.
+#date
+2026-12
+#tags
+accessibility, ChatGPT

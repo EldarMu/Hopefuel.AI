@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u6ueaczk1sy
+@g0t-cheeri0s
+Nothing amazing at all, especially compared to some of the stuff here, but after recently being diagnosed with melanoma skin cancer I built a website to log updates to save me repeating the same conversations over and over to family and friends. Simple home page with patient update overview, updates page that functions like a blog that I can post to directly from Claude, an information page to help people learn about melanoma, a 90s Geocities style guestbook, and a custom game I made where you shoot treatment needles at cancer cells (that are definitely not based on Nigel Farage...).
+
+I'm a graphic designer by trade but code has never been my strong point so with the help of Claude to create it, and a good friend to properly set it up via GitHub and CloudFlare, it's been a MASSIVE QOL update for me and I'm nearing 3000 views in just a few months as it's been shared around.
+
+benhascancer.com
+#date
+2026-12
+#tags
+health, creative-work, technology, Claude

@@ -1,0 +1,26 @@
+https://x.com/frederickjames/status/2134653427406025066
+@frederickjames
+ChatGPT just saved my wife's life
+
+Her symptoms:
+- Constant need to urinate
+- Burning when urinating
+- Lower back pain right side
+
+We did tests at hospital
+Doctor said was all clear
+
+I sent results to Astra 6.3:
+- Elevated leucocyte (100)
+- Elevated erythrocytes (150)
+- CRP 10.4 (inflammation)
+
+Diagnosis: Confirmed UTI, very likely kidney infection. Left untreated can cause: permenant kidney damage & sepsis.
+
+She's now on a course of antibiotics. Not ideal, but better than the alternative.
+
+AI access is a human right.
+#date
+2026-12
+#tags
+health, family-and-relationships, ChatGPT

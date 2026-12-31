@@ -1,0 +1,17 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u7smnjfhmw0
+@217blaster217
+Fixing my car, I asked him to help me fixing my octavia telling him what seems to be wrong
+
+- he told me to buy 5€ obd2 cable from aliexpress
+- I plugged the connector to laptop
+- he ran diagnostic, told me that this have 4 probable causes
+- then he sent me to disconned a connector, then disconnect a vacuum hose and check whether its pulling, checked few voltages with multimeter
+- 15 minutes later it was down to one possibility, that being broken air mass sensor
+- pointed me toward a scrapyard which posted they received similar octavia few days prior
+
+All done and fixed 🫡
+Later on, did the same thing with 40€ cable and new mondeo and dacia, would recommend
+#date
+2026-12
+#tags
+daily-life, Claude

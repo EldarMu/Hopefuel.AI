@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ynxk3j/i_used_claude_to_contest_a_medical_bill
+@AndYetAnotherUserID
+I used Claude to contest a medical bill
+
+Dentist sent me a statement from the last three years showing a $500 balance. All my cleanings x-rays crowns cavities everything were jumbled in there just a bunch of numbers. I had no way of knowing what to attribute that $500 too. I uploaded the multi page PDF to Claude and it quickly identified a procedure that the insurance company had rejected twice. It further suggested that I request an email from the dentist with all the supporting paperwork for that procedure. It even wrote the email for me. After receiving the documents from the dentist, I uploaded them to Claude again and it wrote a letter for me to send to the Dentist asking for the charge to be removed. Based on the fact that they failed to reply to the insurance company they never sent me a bill and more it took just about a day for the dentist too agree to drop all the charges.
+#date
+2026-12
+#tags
+money-and-consumer, law-and-bureaucracy, Claude
