@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u54oi43keg4
+@Ok-Construction-4358
+I built a full medical database - I have a numbers of morbities (the last 4 years have been hell) - countless Dr visit, tons of tests, etc.  All of them on paper.  I converted all to pdf and let Claude sort it all and build a full database on Obsidian.
+
+Now I can quiz Claude and it pulls the information from the database. I am using it not only to get information but also building a checkup calendar etc etc.  And this is only with 4 years medical records.
+
+As I add more data - the benefits to me will be enormous.
+#date
+2026-12
+#tags
+health, Claude

@@ -1,0 +1,15 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u5i5ppk3s4j
+@tgm0
+My father handed me over 30.000 short clips, all acquired by placing trailcams in the woods close by where we live.
+
+The clips depicts any sort of animal that wonders around those woods, but especially brown bears which my father was very fond of since he was young.
+
+Claude wrote us Phyton script to scan all these files and add metadata to each clip, listing all of the different animals depicted in them.
+
+Now I can just import all of those clips inside a video editing software, search for squirrels and find all squirrels related clips at once.
+
+I still cannot believe this worked out almost straight away.
+#date
+2026-12
+#tags
+animals-and-nature, family-and-relationships, technology, Claude

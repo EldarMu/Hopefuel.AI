@@ -1,0 +1,10 @@
+https://www.reddit.com/r/ClaudeAI/comments/1yllhlx/comment/19u65l8ggjtib
+@Clear_Business_422
+Yes
+I have the pro plan and am in university now. I feed Claude the lectures from course content and give it access to a GitHub repository I forked called Anima (an animation kit). Then I have it make diagram style lessons which teach me the topics I am required to learn.
+
+I have autism and ADHD, which make attention span and focus very difficult. Unfortunately, the biggest thing about learning is that at the end of the day it is on you to put in the work. AI will make the process easier and help with explaining complicated processes though, use it as a tool and make sure you are actually testing recall on yourself. I have Claude make post-lesson quizzes, exam questions, etc.
+#date
+2026-12
+#tags
+education, accessibility, Claude

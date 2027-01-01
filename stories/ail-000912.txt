@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u5wxn8j3a5f
+@smj2023
+I recently used it during a sales tax audit and it found multiple things:
+- an error in the auditors spreadsheet that was adding $50k in tax due
+- a rule that allowed $40k in tax due to drop off because we delivered a product to clients in other states
+
+Claude saved us almost six figures. We ended up only owing $10k in the audit.
+#date
+2026-12
+#tags
+law-and-bureaucracy, money-and-consumer, work, Claude

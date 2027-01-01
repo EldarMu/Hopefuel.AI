@@ -1,0 +1,17 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u51glko2n1d
+@ronan125
+I used Claude Code to renegotiate my home loan. The bank kept saying no, quoting various non transparent markups they have applied to arrive at my rate, but I got Claude to research the law, the banks own published documents elsewhere that explains how their spread is calculated, and finally wrote an email asking them why they are applying a risk premium when my credit score is much above the threshold for that.
+
+Long story short, I got a 0.85% interest reduction.
+
+Edit: Thanks for the award!
+
+What worked was that I escalated to the right people, with the right evidence and tracking numbers, and Claude helped me figure out those steps and not give up.
+
+Based on requests below and in DM, I wrote a simple skill dot md with what to do. You can point your agent or AI tool here: renegotiate-home-loan (https://github.com/coder-kuttappan/skills/blob/main/skills/renegotiate-home-loan/SKILL.md)
+
+Let me know if it works!
+#date
+2026-12
+#tags
+money-and-consumer, law-and-bureaucracy, Claude Code

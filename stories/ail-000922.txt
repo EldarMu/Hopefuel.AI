@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u5a21o6n0o5
+@chichiguy1
+My daughter who attends a small college was having a tough time planning her next semester classes and hitting all the requirements for her degree and major. I uploaded the course catalog and had it build a Google sheet for each of the remaining semesters, color coding by subject and requirements and also mapping out the available classes. Worked really well and her friends are all using it now.
+
+Happy to upload the skill too.  I’m thinking of vibe coding it to a site or app.
+#date
+2026-12
+#tags
+education, family-and-relationships, Claude

@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u5mdqnp3vvo
+@WillInLondon
+Doing all my Spanish bureaucracy for me, it's saved me hours of pointless queuing and getting turned away because I didn't have the photocopy of the right form.
+
+I took my car for an ITV (MOT, yearly or bi-yearly mandatory technical revision), and got turned away because it didn't have the technical sheet, which I knew when I bought it as post 2016 cars don't have it, as I was told it was now digital. So when I told that to the ITV centre, they said yes, but you still have to have it printed out, so after some back and forth of me pointing out that's that not digital then, and why don't they look it up then, and being told that I have to do that, not them, I had to storm out, book the next available appointment, and drive around illegally for about 3 weeks. I used Claude to do the entire cumbersome time wasting process of getting a digital certificate, installing it, then using it to go to the DGT (Spanish traffic administration basically), and paying them 8€ something to get my "digital technical sheet", which is identical to the pre 2016 technical sheet, only now I have to print it a scrappy bit of A4 paper, and bring it to the ITV centre who refused to look it up and print it themselves. Classic Spain. Without Claude this would have taken a lot longer than it did.
+#date
+2026-12
+#tags
+law-and-bureaucracy, daily-life, Claude

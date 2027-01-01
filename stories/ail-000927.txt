@@ -1,0 +1,13 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u60m9ewnspx
+@sweet_anteater
+I live on a sailboat and I'm currently crossing an ocean with a boat computer that Claude and I built together. I'm not a professional programmer.
+
+A Raspberry Pi talks to two Victron battery systems (12V house, 48V electric motor), a couple of smart switches, Starlink and the NMEA sensors. The dashboard decides when the water heater and the chargers may run based on state of charge and sunshine hours, and refuses to switch anything when the battery data is stale or missing. There's a GPS anchor watch that calculates the swing circle from chain length plus depth, a NAVTEX weather receiver, a ship's log in UTC with a separate "board time" you shift at every time zone change, and a data counter per device after 28 GB of phone backups quietly ate my Starlink plan mid-crossing.
+
+O and I connected wind direction, speed and AIS to my LED lightplan. Now I know where AIS targets are, which targets have a worrisome CPA and in which direction the wind blows without leaving my bed.
+
+Smart sailing is amazing
+#date
+2026-12
+#tags
+technology, daily-life, Claude

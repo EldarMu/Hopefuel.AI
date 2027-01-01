@@ -1,0 +1,90 @@
+https://x.com/PI010101/status/2133066120408305927
+@PI010101
+With the help of Grok bot, I traced a rather remarkable error in a public childhood leukemia dataset all the way to a published scientific paper.
+
+The error is almost embarrassingly simple.
+
+TARGET is a research initiative focused on cancer in children. Its publicly available childhood leukemia dataset on cBioPortal contains a large text file (32 MB) called data_cna.txt with 20,641 rows and 764 sample columns.
+
+Each row corresponds to a gene. Each column corresponds to a biological sample from a child. The entries are numbers −2, −1, 0, 1, 2, indicating whether copies of a gene have been lost or gained in the cancer cells.
+
+Here is the problem.
+
+The entire numerical table is shifted by one column relative to the sample IDs. The genetic information under one child's sample ID actually belongs to the next sample, usually from another child. The last column is entirely empty (NA).
+
+How did the bot verify this?
+
+First, it compared the table against another file from the same study containing chromosome-level measurements. Bot reported that the median correlation between the two measures of genomic alterations rose from 0.027 to 0.831 after shifting the columns by one.
+
+Then the bot went through the GitHub history and found the original, correctly aligned file from April 2018. The error was introduced in July 2018.
+
+So this error has been sitting there for more than eight years.
+
+All 15,749,083 numerical entries matched the original file after accounting for the one-column shift. Every single one.
+
+Why does this matter?
+
+There are other files containing information about these children, including their age, clinical history, treatment and survival outcomes.
+
+Suppose X_i is some genetic measurement of child i and Y_i is their survival outcome. You want to investigate
+
+Corr(X_i, Y_i).
+
+Instead, you are effectively investigating
+
+Corr(X_(i+1), Yᵢ).
+
+You are trying to predict one child's survival using another child's genetic information.
+
+What makes this error particularly difficult to detect is that almost all marginal distributions remain unchanged. Even correlations between different genes within the same table remain essentially unchanged.
+
+But here is where things get really interesting.
+
+I asked AI bots to find published papers that used the erroneous data and to reproduce their results.
+
+Consider this 2021 paper published in Frontiers in Cell and Developmental Biology.
+
+https://doi.org/10.3389/fcell.2021.706129
+
+One of the central findings of the paper was a statistically significant association between deletion of a gene called ADAM6 and poorer survival in children with leukemia.
+
+AI reproduced the published results using the erroneous data. It even reproduced all 10 rows of Table 5, including all 10 p-values to the reported precision.
+
+Then it repeated the calculations using the original, correctly aligned data.
+
+Here is what happened to the p-values (erroneous data → correct data).
+
+• Overall survival, log-rank test: 0.0440 → 0.1460
+
+• Overall survival, Gehan–Breslow–Wilcoxon test: 0.0304 → 0.2331
+
+• Residual disease on day 8: 0.0231 → 0.2224
+
+• miR-574 expression: 0.000104 → 0.1151
+
+With the erroneous data, all four results were statistically significant at the conventional 5% threshold.
+
+With the correct data, none of them is statistically significant, even at the more generous 10% threshold.
+
+In particular, the corrected analysis no longer provides sufficient statistical evidence for one of the paper's central claims.
+
+Perhaps the most striking observation is that both datasets contain exactly 455 samples with an ADAM6 deletion. Yet 313 out of 682 patients change their deletion classification after correction.
+
+Of course, this does not mean that there is no association between ADAM6 deletion and survival. It means that the corrected analysis no longer establishes one statistically.
+
+Nor am I suggesting any misconduct by the authors. The error appears to have originated in the public database itself.
+
+Anyone can download the files and check.
+
+Study:
+https://www.cbioportal.org/study?id=all_phase2_target_2018_pub
+
+Erroneous file:
+https://media.githubusercontent.com/media/cBioPortal/datahub/d5f07cdbc33a25089222f91c6ec07a972da783a4/public/all_phase2_target_2018_pub/data_cna.txt
+
+Original April 2018 file without the error:
+https://media.githubusercontent.com/media/cBioPortal/datahub/2d19374c8c41f563973007d51169a2b11c4e1f2a/public/all_phase2_target_2018_pub/data_CNA.txt
+#date
+2026-12
+#tags
+health, technology, Grok
