@@ -1,0 +1,15 @@
+https://www.reddit.com/r/ClaudeAI/comments/1yjw8vq/comment/19u2nr8858279
+@ZarBandit
+I used it to strategize negotiating my pay at a new job.  Netted $12k more annually above the initial offer.  I got to 75% of the posted salary range which was considered essentially near the practical ceiling.
+
+AI helped shape everything, including what positions to apply for, how to consider and rank the positions, optimizing my resume.
+
+One of the things it helped me appreciate is that I can augment my current work with other areas of expertise.  So my current job doesn’t have to check every box perfectly.
+
+E.g. So if the job doesn’t use a skill I have, like coding, I can still demonstrate it with current OSS contributions.
+
+So, a sounding board / career coach at every step of the process.  I’ll never go it alone again.
+#date
+2026-12
+#tags
+work, money-and-consumer, Claude
