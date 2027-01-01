@@ -1,0 +1,23 @@
+https://x.com/ElitzaVasileva/status/2131401477528723858
+@ElitzaVasileva
+Yesterday, my Claude agent saved me for the second time! 🥹
+
+During our meetup, I recorded a 13-minute video of everyone introducing themselves.
+
+When I tried to stop recording, I accidentally held the button for too long and saw one word on the screen: Cancelled.
+
+I literally froze. The entire video was gone.
+
+Devastated, I immediately connected my Osmo Pocket to my laptop and asked Claude to investigate.
+
+It found the raw data in an unusual location, in a weird format that needed to be decoded.
+
+And somehow, Claude recovered the entire video!
+
+The relief I felt was indescribable.
+
+Never been more grateful to live in the era of AI ❤️
+#date
+2026-12
+#tags
+technology, community, Claude
