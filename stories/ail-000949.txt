@@ -1,0 +1,19 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u4wf9ban3tt
+@Real-Ticket-9315
+Got three anxious old dogs through bonfire night with zero meltdowns
+Our three dogs (8 to 11 years old) are wrecked by fireworks every year. This time the vet gave us a pile of meds: a calming tablet for each dog, Tessie at three different doses, and Sileo as a backup. Each one came with its own rules on timing, food and repeat doses.
+I photographed the prescriptions and labels and gave them to Claude. It turned them into a one-page, colour-coded fridge plan:
+
+- A card for each dog with their doses
+- A timeline for the night with tick boxes (tablets at 2pm, dinner done by 4, Tessie at 5)
+- Golden rules (no food 1 hour either side, 3 hours between doses, max 3 a day)
+- A red "call the vet if" box
+- A dose log on the back
+
+It also spotted that I'd mixed up which dogs were on which tablet, and planned around the bottle that would run out first.
+It was our best bonfire night ever. The dogs heard the bangs and just didn't react. Underfloor heating cranked up and some beats on helped too. Mostly, though, we just followed the sheet instead of juggling syringes in the dark.
+Not clever AI stuff, just stressful admin turned into something calm.
+#date
+2026-12
+#tags
+animals-and-nature, Claude

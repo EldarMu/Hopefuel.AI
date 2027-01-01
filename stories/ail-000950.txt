@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeCode/comments/1ykokyb/created_a_program_for_my_kid_struggling_in_math
+@Responsible_Play_472
+Created a program for my kid struggling in Math
+
+I have a kid who is struggling with math, so I had the idea to create a game, like a Duolingo but for math, with a gamification aspect. As my she does lessons, she earns coins and can spend them to customize her character, buy a house, buy furniture, etc.
+
+So far, she actually loves it. She doesn't see it as a boring chore, but really enjoys playing it. And the important part - she's actually getting better. This is probably one of the best uses of Claude Code I've thought of, because it's tailored to her specific needs and what she struggles with.
+#date
+2026-12
+#tags
+education, family-and-relationships, Claude Code

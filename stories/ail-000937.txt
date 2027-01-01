@@ -1,0 +1,14 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u51jjs3eip0
+@paris1129
+Got my late mom's unclaimed money back from the state, and Claude did most of the detective work.
+The state was holding an old uncashed check in her name, reported by a bank she never banked with, as far as I knew. They sent me a letter asking for proof she'd done business with that bank. I had no idea what the check even was.
+I pointed Claude at a folder of her old tax returns and estate paperwork. It went through dozens of PDFs, ran OCR on the scanned ones, and connected two things I never would have:
+My dad's estate tax return from years earlier listed joint accounts my parents had at a bank that later merged into the one holding the check.
+A tax form from her employer had the same unusual ZIP code as the state's record. That told us the check was almost certainly final pay her employer's HR issued after she passed.
+Then it built an upload-ready packet: a cover letter explaining the connection, the relevant pages, and my dad's SSN blacked out so it couldn't be recovered from the file. The letter also updated my mailing address, since I'd moved.
+The claim was approved the next day, with interest. Claude even opened the approval letter in my email to confirm the check was going to the right address.
+The part that feels like cheating: I never would have thought to dig through an estate return from more than a decade earlier.
+#date
+2026-12
+#tags
+law-and-bureaucracy, money-and-consumer, family-and-relationships, Claude

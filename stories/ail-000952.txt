@@ -1,0 +1,33 @@
+https://x.com/NektariosAI/status/2132668899627794676
+@NektariosAI
+Some fear AI. I fear what would’ve happened without it.
+
+On December 7th, my startup, DeepTrading.ai, experienced a serious cyberattack that lasted 12 hours. I am still shaken by what happened.
+
+GPT Astra was the first to alert me that I had fallen victim to a phishing attack.
+
+But what Claude did next was absolutely extraordinary.
+
+Claude was literally monitoring the intruder inside my AWS infrastructure and UNDOING IN REAL TIME what the intruder was doing.
+
+The intruder created an access key. Claude deleted it.
+The intruder created two more. Claude deleted both.
+The fifth key lasted just 35 seconds!
+
+I was witnessing an AI model actively defending my infrastructure against a human adversary.
+
+Wow, just wow!
+
+With all the negative publicity surrounding AI, I felt compelled to share my experience.
+
+And what better way to tell this story than to use AI itself to create a cinematic reenactment of those terrifying 12 hours?
+
+How AI Helped Me Fight a 12-Hour Cyberattack
+A true story.
+youtu.be/VRE8oJELwAI
+
+@sama @thsottiaux @AnthropicAI @bcherny @DarioAmodei @ylecun @geoffreyhinton @GaryMarcus @Grady_Booch @Yoshua_Bengio
+#date
+2026-12
+#tags
+work, technology, Claude, ChatGPT

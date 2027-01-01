@@ -1,0 +1,12 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u57facj757l
+@aisimulation7
+Never heard of a rent escrow agreement prior to then. Spent a few weeks familiarizing myself with Maryland and PG County landlord-tenant laws and had more than enough supporting evidence.
+Given the relatively limited scope of the case, the time allotted for the hearing, and the finite number of plausible arguments either party could make, I generated a third-person simulation of how the hearing would likely unfold. From that, I developed a playbook and a branching decision tree, identifying four to six likely responses from opposing counsel at various stages of the hearing, with even fewer variables in some instances. Although I wasn’t able to follow it response for response in real time, it came surprisingly close to how things actually unfolded and put me in a pretty favorable position.
+The apartment complex was extremely disorganized, and despite having a fairly large law firm from Bethesda representing them, a young attorney, probably in her late 20s or early 30s, showed up on their behalf the day of the hearing. She wasn’t even aware of the rent escrow filing and thought she was there for a failure-to-pay-rent complaint, which the judge threw out once he learned of the rent escrow filing and saw the photos. She requested a continuance to buy them some time, which the judge granted.
+We came back a little less than a month later. I had set aside six months’ worth of rent in a separate savings account, and when they questioned whether the funds were actually available, I showed them the account. Once the judge learned that I was no longer living there at that point, he ruled that I could keep the money, and that was that.
+The same mf management company tried to send a bill for that exact amount to collections a little over a year later. I provided the collection agency with the court’s ruling and put them on notice that any further attempt to collect would constitute the knowing enforcement of a nonexistent legal obligation, potentially exposing them to liability for deceptive and unconscionable debt collection practices under both Maryland and federal law.
+(actually used ChatGPT in 2023 that was something different and I’ve never shared this publicly until now)
+#date
+2026-12
+#tags
+law-and-bureaucracy, money-and-consumer, ChatGPT

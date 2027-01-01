@@ -1,0 +1,15 @@
+https://news.ycombinator.com/item?id=50899095
+@whydoineedthis
+I used AI significantly for an EEOC employment dispute, and for an ethics complaint where my son was getting abused in ABA.
+
+In the first case my attorney was actually working against me, because they were predators. AI helped me at every step and got me to trial.  We settled in arbitration and honestly I wish I used ONLY AI instead of legal representation.  AI didn’t discourage me just because there wasn’t clear precedent set, and just focused on helping.  I will say that I got more honest (and maybe more helpful) when I asked it to argue against my arguments rather than for  them.  The cases it mentioned couldn’t be cited as always accurate, but they often pointed me in the right direction.
+
+For the ethics complaint, the first step a person need to do is read 160 page ethics manual and pick out the statutes which were violated. Yes, you need to tell them why they shouldn’t hit your kid in very precise terms. I loaded that tomb into ChatGPT, described what happened, and like magic it spat out the 20 or so violations. It wasn’t perfect, some were overzealous suggestions, and it might have hallucinated some minor details. Proof reading a discrete list was WAY easier and faster than doing it from scratch.  Many I wouldn’t have even realized buried amongst the rubble of possibilities.  Since ethic complaints are a civil process, lawyers aren’t even allowed. AI was truly a blessing in my time of need.
+
+While I can’t buy all the nonsense that AI can replace everyone for everything, they sure are useful when the alternative is no-one, or worse, people working against your interest despite being paid.
+
+These experiences have forged my beliefs that AI does have a real useful place in our society.  It might be hard to find out how, and I’m afraid we may even be missing the point by overhyping it.  I hope we find a way to coexist.
+#date
+2026-12
+#tags
+law-and-bureaucracy, family-and-relationships, work, ChatGPT

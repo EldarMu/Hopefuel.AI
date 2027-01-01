@@ -1,0 +1,9 @@
+https://x.com/Kulkarni/status/2132573107319689612
+@Kulkarni
+Is there a bot to help one in the emergency room? Gemini helped me when I was in the emergency room. While waiting for the doctor (more than 4 hours), Gemini suggested a test that a nurse could perform without a doctor. The test put me in the right direction and helped the doctor.
+
+I also want a bot to help during my stay in the hospital, like never asking for anything when the shift is changing.
+#date
+2026-12
+#tags
+health, Gemini

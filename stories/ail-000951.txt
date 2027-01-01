@@ -1,0 +1,21 @@
+https://www.reddit.com/r/ClaudeCode/comments/1yktgmj/claude_code_for_a_small_carpentry_business
+@Icy-Condition-1214
+Claude code for a small carpentry business
+
+Good afternoon. Just want to share my experience with Claude Code and ask for tips and new ideas.
+
+I have a small carpentry business and the major problem is time. So inspired by some friends and this community I installed Claude Code and has been the best 22euros a month I’ve spent in a long time.
+
+I’ve built with zero coding experience an artifact that has all I need to run my business. Tasks, client info, quotes, ongoing projects and which phase they are in. I can see finance reports on my billing versus spending. I can now manage my stock and not run out of screws in a middle of a job.
+This was the first thing that really showed me what Claude was able to do.
+
+After that I started to install extensions on sketchup to make 3D models faster. I have a library with kitchen modules and wardrobe modules, accessories and a bunch of other stuff.
+It always amazes me to compare how much time I would spend doing this and the amount of time Claude takes.
+
+I really do believe that Claude Code can improve small businesses and leave free time for the person to build to create and have time for himself.
+
+Let me know what tips and experiences do you have on using Claude Code as a small business owner
+#date
+2026-12
+#tags
+work, Claude Code

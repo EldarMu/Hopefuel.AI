@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ClaudeAI/comments/1ykurd6/comment/19u4mu1u88tuo
+@rainfal
+Claude + slicer mcp.  I uploaded my medical imaging into it and had it help map out bone tumors and deformities for my rare disease, so I could make myself a treatment plan, mapped out the relevant surgical procedures and helped me pinpoint surgeons who may be able to perform them.
+
+Now I can finally have proper proactive treatment instead of relying on some doctor to catch a deteriorating limb in time and losing my career over and over again.
+#date
+2026-12
+#tags
+health, Claude

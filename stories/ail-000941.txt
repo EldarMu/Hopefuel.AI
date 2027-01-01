@@ -1,0 +1,9 @@
+https://news.ycombinator.com/item?id=50887453
+@endymi0n
+To be fair the post it was referring to made its statement without regards to jurisdiction. I also don’t see the value of human lawyers for claims. just had Claude going through the paperwork for a scooter claim I have and it discovered two weaknesses in the contract clauses that made it an immediate return at the sellers cost, so I gave them a red-teamed and watertight letter Claude prepped as per my request. Seller ignored me, so I had a lawyer send exactly the same letter and they gave in two hours after. That was completely unnecessary in my eyes, these days I would kill for a letterhead-as-a-service lawyer.
+
+Where I think humans will prevail are criminal and huge white collar matters - but mostly because what you need to do in order to effectively win these cases will go against the core alignment of most modern LLMs. These will try to diligently win at the chessboard with their autistic smartness and not brush away the pieces, saying we’re playing checkers now (rig the jury, golf with their lawyer friend, bribe witnesses, Epstein their way through the world).
+#date
+2026-12
+#tags
+money-and-consumer, law-and-bureaucracy, Claude
