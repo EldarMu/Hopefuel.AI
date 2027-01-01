@@ -1,0 +1,17 @@
+https://www.reddit.com/r/ChatGPT/comments/1yjik5h/my_dad_doesnt_know_how_to_code_at_all_and_just
+@S4lVin
+My dad doesn't know how to code at all and just built a custom iPhone USB tethering driver with ChatGPT because Apple's is from 2013
+
+My dad's been complaining for a while because USB tethering his iPhone to his Windows PC was way slower than the speed on the phone itself. Turned out Apple's Windows driver is from like 2013 and was choking his bandwidth for some reason.
+
+Earlier tonight I made an offhand joke like "just tell ChatGPT to write you a new one then" and walked off. My dad knows literally nothing about programming. Not even the basics.
+
+A few hours later he calls me over to his desk and shows me his screen. ChatGPT had practically done the whole thing for him and he already had a working custom driver running. It even has a tiny window that auto-reconnects and shows live speeds. Ran a speedtest and he's pulling around 500 down / 72 up over the cable now, basically matching his phone. I didn't touch his mouse or keyboard once.
+
+People make basic websites and simple apps with AI every day so whatever, I'm used to seeing that. Still threw me off watching my dad deal with proprietary USB drivers in a single night just so his hotspot wouldn't suck. Pretty wild that anyone can just put together legitimately complex custom software for their own random problems now.
+
+Edit: I refined his version to make it portable and work everywhere, here is the link to GitHub: https://github.com/JustSalvin/tetherwire
+#date
+2026-12
+#tags
+technology, family-and-relationships, ChatGPT

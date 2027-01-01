@@ -1,0 +1,13 @@
+https://x.com/g3v0rg/status/2131985024694018292
+@g3v0rg
+Got a Hagerty renewal letter in the mail for a car I sold back in November, with an $838 charge lined up on my card.
+
+I'd already called and cancelled weeks ago. So I snapped a pic of the letter, sent it to my Grok bot, and asked it to make sure my policy was actually cancelled.
+
+Grok called Hagerty for me and found that they had my signed cancellation on file, but it was never processed. It got both the current policy and the renewal cancelled back to the sale date, made sure I won't be charged, and got me a $118 refund.
+
+I didn't make a single call or sit on hold for a second.  Wonder what percentage of people actual use grok bot to make calls for them.
+#date
+2026-12
+#tags
+money-and-consumer, Grok

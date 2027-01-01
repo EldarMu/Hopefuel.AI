@@ -1,0 +1,32 @@
+https://x.com/blakthor0/status/2131796222059172326
+@blakthor0
+holy sh*t. i paid $3,024 in property tax for a pool i don't have
+
+the county had my house at $418,000. i gave claude code the county's file on it and one prompt. 9 minutes later it found $63,000 that isn't there:
+
+→ a pool the previous owner filled in in 2019: $24,000
+→ my garage counted as living space, 280 sq ft: $31,000
+→ a 3rd bathroom. i have 2: $8,000
+→ 7 sales on my street this year: $191 a sq ft. mine: $225
+
+6 years of tax on that pool. my kids grow tomatoes in it now
+
+it sent nothing. it asked me about each line and wrote the appeal
+
+i mailed it with 4 photos. 4 months later the county cut $58,000 off my value. $1,218 a year back
+
+you can check yours:
+
+1. on your county assessor's site, find your address. save your property record and assessment notice as pdf
+2. on redfin, filter homes sold near you in the last 12 months and click "download all" (or save listings as pdf)
+3. put it in a folder, open a terminal there, type claude
+4. paste this: "read my property record, assessment notice and these sales. go through every feature on the record and ask me which are wrong. compare my value per sq ft with the sales. list every error in $ with the math, then draft an appeal letter. don't send anything"
+5. walk your house with the record, take photos, check the appeal deadline
+
+property tax: $8,778 → $7,560 a year
+
+what does your county think is in your yard?
+#date
+2026-12
+#tags
+law-and-bureaucracy, money-and-consumer, Claude Code

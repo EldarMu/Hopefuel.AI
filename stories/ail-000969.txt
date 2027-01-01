@@ -1,0 +1,27 @@
+https://x.com/Lipdryy/status/2131835345628954978
+@Lipdryy
+Support said "no refund" 4 times in 2026. Grok wrote my 5th message. They folded in 11 minutes
+
+The airline cancelled my $612 flight. I flew with someone else and asked for my money back
+
+The agent's 4 answers:
+"your fare is non-refundable"
+"it was weather"
+"take a travel credit"
+"we'll add a $50 bonus"
+
+I pasted the whole chat into Grok. It said all 4 were wrong:
+→ if the airline cancels, a non-refundable fare doesn't matter
+→ the reason doesn't matter either, weather included
+→ a credit only counts if you accept it, and I never did
+
+Then it wrote one calm message citing the DOT refund rule and asking for the $612.40 back on my card
+
+"One moment, I'm checking with my supervisor"
+11 minutes later: full refund approved
+
+4 no's from a human. 1 message from Grok
+#date
+2026-12
+#tags
+money-and-consumer, law-and-bureaucracy, Grok

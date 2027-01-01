@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1yjz8kp/felt_like_i_was_paying_too_much_in_heating_on_my
+@Pentt4
+Felt like I was paying too much in heating on my brand new heat pump. Claude found it was installed wrong.
+
+I had my home assistant keep track of all my heat runs for a week and found it was constantly diverting to emergency heat when it wasn’t even that cold. Pointed Claude at it and it found out that the thermostat was set to as a gas back up. Because I have no gas it wouldn’t run properly and would divert to emergency.
+
+Saves me about $6 a night.
+#date
+2026-12
+#tags
+money-and-consumer, daily-life, Claude

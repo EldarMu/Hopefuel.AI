@@ -1,0 +1,9 @@
+https://www.reddit.com/r/ChatGPT/comments/1yjam2o/chatgpt_found_a_crypto_miner_on_my_pc
+@bunairi
+ChatGPT found a crypto miner on my PC
+
+Got bored and asked Codex to find how I can improve my PC load time and find how I can free up more storage. It ended up finding a crypto miner that's been running on my PC since March 2025.
+#date
+2026-12
+#tags
+technology, ChatGPT, Codex

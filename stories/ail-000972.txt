@@ -1,0 +1,11 @@
+https://www.reddit.com/r/ClaudeAI/comments/1yj8uob/comment/19u1j8gmmfo9u
+@shifting_baselines
+For me, it’s geneology apps. In the old days, there were only a few choices, none for Macs, and most were expensive and sucked. I’ve been wanting to work on some family tree info for awhile, but never had a tool to do it.
+
+I built a friendly and powerful Web app, set it up so some of my family members can contribute notes and images.  I have a Claude agent doing research on various threads, reporting back for my review, populating the tree with clippings, documents, photos, etc.
+
+Only took a few days to get it up and running well, and adding more tweaks is addictive.  Most recently I had the thought that since we have the dates and places for so many people, why not put it all on a map? Before long I had a beautifully animated timeline of several dozen of my ancestors moving around the world over the last 200 years.  Fun stuff.
+#date
+2026-12
+#tags
+family-and-relationships, creative-work, technology, Claude

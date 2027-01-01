@@ -1,0 +1,7 @@
+https://x.com/adihex_18/status/2131737638059290688
+@adihex_18
+Claude helped me write an amdgpu driver patch which avoided faulty regions in my VRAM, helped me salvage a 6GB graphics card which had only 24MiB faulty
+#date
+2026-12
+#tags
+technology, Claude
